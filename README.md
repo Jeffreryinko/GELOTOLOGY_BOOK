@@ -2,7 +2,7 @@
 
 사람은 왜, 무엇에, 어떻게 웃는가 — 12권 180장.
 
-- 사이트: https://jeffreryinko.github.io/gelotology_book/
+- 사이트: https://jeffreryinko.github.io/GELOTOLOGY_BOOK/
 - 책 모드(오닉스 7인치 전자잉크 · 갤럭시 폴드6 펼침/접힘): `/book/`
 - 연구 자료실(원 설계 구글 시트 「웃음학」 24개 탭): `/lab/`
 

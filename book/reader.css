@@ -80,3 +80,4 @@ body.eink .seg button.on{background:#000;color:#fff}
 
 /* 폴드6 접힘: 좁은 화면 */
 body.narrow{--padX:18px;--padTop:16px;--padBot:12px;--gap:36px}
+#flow table{border-collapse:collapse;width:100%;font-family:var(--sans);font-size:.82em;margin:.8em 0;break-inside:avoid}#flow th,#flow td{border-bottom:1px solid var(--line);padding:.35em .3em;text-align:left;vertical-align:top}
