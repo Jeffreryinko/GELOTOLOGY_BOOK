@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<title>책으로 읽기 — 웃음학</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="reader.css">
+</head>
+<body>
+<div id="app">
+  <header id="bar" class="ui">
+    <a class="back" href="../index.html" aria-label="웃음학 홈">← 웃음학</a>
+    <select id="vol" aria-label="권 선택"></select>
+    <button id="tocBtn">목차</button>
+    <div class="seg" role="group" aria-label="판 선택"><button data-mode="orig">원본</button><button data-mode="read">읽기모드</button></div>
+    <div class="seg" role="group" aria-label="글자 크기"><button id="fsDown" aria-label="글자 작게">가−</button><button id="fsUp" aria-label="글자 크게">가+</button></div>
+    <select id="device" aria-label="기기">
+      <option value="auto">기기: 자동</option>
+      <option value="onyx7">오닉스 7인치 (전자잉크)</option>
+      <option value="foldOpen">폴드6 펼침 (두 쪽)</option>
+      <option value="foldClosed">폴드6 접힘 (한 쪽)</option>
+    </select>
+    <select id="theme" aria-label="테마">
+      <option value="paper">종이</option>
+      <option value="white">흰색</option>
+      <option value="night">야간</option>
+    </select>
+  </header>
+
+  <main id="stage">
+    <div id="clip"><article id="flow"></article></div>
+    <div class="tap left" id="tapL" aria-hidden="true"></div>
+    <div class="tap mid" id="tapM" aria-hidden="true"></div>
+    <div class="tap right" id="tapR" aria-hidden="true"></div>
+  </main>
+
+  <footer id="status">
+    <span id="chapName"></span>
+    <span id="pageNo"></span>
+  </footer>
+
+  <nav id="toc" class="ui" hidden>
+    <div class="tochead"><strong id="tocTitle"></strong><button id="tocClose">닫기</button></div>
+    <ol id="tocList"></ol>
+  </nav>
+</div>
+<script src="reader.js"></script>
+</body></html>

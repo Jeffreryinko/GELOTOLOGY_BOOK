@@ -1,0 +1,82 @@
+/* 책 모드: 오닉스 7인치(전자잉크) · 갤럭시 폴드6 펼침/접힘 */
+:root{
+  --bg:#f6f1e6; --fg:#1d1a16; --fg2:#4b443b; --line:#d8ceba; --accent:#9c4521; --ui:#efe8d9;
+  --fs:19px; --lh:1.85; --padX:28px; --padTop:22px; --padBot:22px; --gap:56px;
+  --serif:"Noto Serif KR","Nanum Myeongjo","AppleMyungjo",serif;
+  --sans:"Pretendard","Apple SD Gothic Neo",system-ui,sans-serif;
+}
+html,body{margin:0;height:100%;overflow:hidden;background:var(--bg);color:var(--fg)}
+body{font-family:var(--sans);-webkit-tap-highlight-color:transparent;word-break:keep-all;overflow-wrap:break-word}
+#app{position:fixed;inset:0;display:flex;flex-direction:column}
+
+/* 상단 바: 기본 숨김, 가운데를 누르면 나타남 */
+#bar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:8px 12px;background:var(--ui);border-bottom:1px solid var(--line);font-size:14px;position:absolute;top:0;left:0;right:0;z-index:20}
+#bar.hide{display:none}
+#bar a.back{color:var(--fg);text-decoration:none;font-weight:600;margin-right:4px}
+#bar select,#bar button{font:inherit;color:var(--fg);background:transparent;border:1px solid var(--line);border-radius:8px;padding:6px 9px;min-height:36px}
+.seg{display:inline-flex}
+.seg button{border-radius:0!important;margin-left:-1px}
+.seg button:first-child{border-radius:8px 0 0 8px!important;margin-left:0}
+.seg button:last-child{border-radius:0 8px 8px 0!important}
+.seg button.on{background:var(--fg);color:var(--bg)}
+
+#stage{position:relative;flex:1;overflow:hidden}
+#clip{position:absolute;inset:var(--padTop) var(--padX) var(--padBot) var(--padX);overflow:hidden}
+#flow{position:relative;height:100%;font-family:var(--serif);font-size:var(--fs);line-height:var(--lh);column-fill:auto;transform:translateX(0);will-change:transform}
+#flow{word-break:normal;line-break:strict}
+#flow p{margin:0;text-indent:1em;text-align:justify}
+#flow p+p{margin-top:.15em}
+#flow .chap{break-before:column;margin:0}
+#flow .chap:first-child{break-before:auto}
+#flow .chap-hd{padding-top:18%;margin-bottom:2.2em;break-inside:avoid}
+#flow .chap-hd .k{font-family:var(--sans);font-size:.72em;letter-spacing:.14em;color:var(--accent)}
+#flow .chap-hd h1{font-size:1.55em;line-height:1.35;margin:.4em 0 .5em;font-weight:700}
+#flow .chap-hd .lede{font-size:.92em;color:var(--fg2);text-indent:0}
+#flow h2{font-size:1.12em;margin:1.6em 0 .7em;line-height:1.5;break-after:avoid}
+#flow h3{font-size:1em;margin:1.3em 0 .5em;break-after:avoid;color:var(--fg2)}
+#flow blockquote{margin:1em 0;padding-left:.9em;border-left:2px solid var(--fg2)}
+#flow blockquote p{text-indent:0}
+#flow ul,#flow ol{padding-left:1.3em;margin:.6em 0}
+#flow li{margin:.2em 0}
+#flow hr{border:0;margin:1.2em 0;text-align:center}
+#flow hr:after{content:"* * *";letter-spacing:.5em;color:var(--fg2)}
+#flow .keypoints{font-family:var(--sans);font-size:.88em;border:1px solid var(--line);border-radius:10px;padding:.8em 1em;margin:0 0 1.4em;break-inside:avoid}
+#flow .keypoints h4{margin:0 0 .4em;font-size:.85em;color:var(--accent)}
+#flow .keypoints ul{margin:0}
+#flow .note,#flow aside{font-family:var(--sans);font-size:.88em;border:1px solid var(--line);border-radius:10px;padding:.8em 1em;margin:1em 0;text-indent:0}
+#flow .vol-title{break-after:column;padding-top:30%;text-align:center}
+#flow .vol-title .k{font-family:var(--sans);letter-spacing:.2em;font-size:.8em;color:var(--accent)}
+#flow .vol-title h1{font-size:2em;margin:.6em 0}
+#flow .vol-title p{text-indent:0;text-align:center;color:var(--fg2)}
+
+.tap{position:absolute;top:0;bottom:0;z-index:5}
+.tap.left{left:0;width:30%}
+.tap.mid{left:30%;width:40%}
+.tap.right{right:0;width:30%}
+
+#status{height:30px;box-sizing:border-box;line-height:18px;flex:none;display:flex;justify-content:space-between;gap:12px;padding:6px 16px 10px;font-size:12px;color:var(--fg2);font-family:var(--sans);white-space:nowrap;overflow:hidden}
+#chapName{overflow:hidden;text-overflow:ellipsis}
+
+#toc{position:absolute;z-index:30;top:0;right:0;bottom:0;width:min(420px,100%);background:var(--bg);border-left:1px solid var(--line);overflow:auto;padding:14px 16px}
+#toc[hidden]{display:none}
+.tochead{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+.tochead button{font:inherit;border:1px solid var(--line);background:transparent;color:var(--fg);border-radius:8px;padding:6px 10px}
+#tocList{padding-left:0;list-style:none;margin:0}
+#tocList li{border-bottom:1px solid var(--line)}
+#tocList a{display:block;padding:11px 2px;color:var(--fg);text-decoration:none;font-family:var(--serif)}
+#tocList a small{color:var(--fg2);font-family:var(--sans);margin-right:8px}
+#tocList a.cur{font-weight:700}
+
+/* 테마 */
+body.t-white{--bg:#fff;--ui:#f3f3f3;--line:#ddd}
+body.t-night{--bg:#151412;--fg:#e4ddd0;--fg2:#a99f90;--line:#3a352e;--ui:#1f1d1a;--accent:#e0915f}
+
+/* 전자잉크: 순수 흑백, 그림자·전환 없음, 굵게 */
+body.eink{--bg:#fff;--fg:#000;--fg2:#222;--line:#000;--ui:#fff;--accent:#000}
+body.eink #flow{font-weight:500;-webkit-font-smoothing:none}
+body.eink *{transition:none!important;animation:none!important;box-shadow:none!important}
+body.eink #status{color:#000}
+body.eink .seg button.on{background:#000;color:#fff}
+
+/* 폴드6 접힘: 좁은 화면 */
+body.narrow{--padX:18px;--padTop:16px;--padBot:12px;--gap:36px}
