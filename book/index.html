@@ -2,6 +2,9 @@
 <html lang="ko"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <meta name="theme-color" content="#ffffff">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="manifest" href="manifest.webmanifest">
 <title>책으로 읽기 — 웃음학</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600;700&display=swap">
@@ -14,6 +17,7 @@
     <a class="back" href="../index.html" aria-label="웃음학 홈">← 웃음학</a>
     <select id="vol" aria-label="권 선택"></select>
     <button id="tocBtn">목차</button>
+    <button id="fsBtn" aria-label="전체화면">⛶ 전체화면</button>
     <div class="seg" role="group" aria-label="판 선택"><button data-mode="orig">원본</button><button data-mode="read">읽기모드</button></div>
     <div class="seg" role="group" aria-label="글자 크기"><button id="fsDown" aria-label="글자 작게">가−</button><button id="fsUp" aria-label="글자 크게">가+</button></div>
     <select id="device" aria-label="기기">
@@ -27,6 +31,7 @@
       <option value="white">흰색</option>
       <option value="night">야간</option>
     </select>
+    <label class="chk"><input type="checkbox" id="autoFs"> 항상 전체화면</label>
   </header>
 
   <main id="stage">

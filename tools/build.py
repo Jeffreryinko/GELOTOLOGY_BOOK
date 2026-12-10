@@ -119,7 +119,12 @@ MODE_JS = """<script>
 function set(m){tabs.forEach(function(t){t.setAttribute('aria-selected',t.dataset.m===m)});panes.forEach(function(p){p.classList.toggle('on',p.dataset.m===m)});try{localStorage.setItem('gl-mode',m)}catch(e){}}
 tabs.forEach(function(t){t.onclick=function(){set(t.dataset.m);history.replaceState(null,'','#'+t.dataset.m)}});
 var h=location.hash.slice(1),s=null;try{s=localStorage.getItem('gl-mode')}catch(e){}
-set(h==='read'||h==='orig'?h:(s||'orig'));})();
+set(h==='read'||h==='orig'?h:(s||'orig'));
+var r=document.documentElement,b=document.getElementById('fsBtn');
+function fs(){return document.fullscreenElement||document.webkitFullscreenElement}
+if(!(r.requestFullscreen||r.webkitRequestFullscreen))b.hidden=true;
+b.onclick=function(){if(fs()){(document.exitFullscreen||document.webkitExitFullscreen).call(document)}else{(r.requestFullscreen||r.webkitRequestFullscreen).call(r)}};
+document.addEventListener('fullscreenchange',function(){b.textContent=fs()?'⛶ 전체화면 끄기':'⛶ 전체화면'});})();
 </script>"""
 
 
@@ -149,7 +154,7 @@ def build_chapters(chs):
         body = f"""<div class="chap-head" style="padding:0 20px"><div class="kicker"><a href="../volumes/{c['vol']}.html">제{int(c['vol'][1:])}권 {esc(vm['name'])}</a> · {c['id']}</div>
 <h1>{esc(c['title'])}</h1>{f'<p class="lede">{esc(c["lede"])}</p>' if c['lede'] else ''}
 <div class="tags">연결 분과 {esc(c['links'])}</div></div>
-<div class="modebar"><div class="wrap"><button class="tab" data-m="orig" aria-selected="true">원본</button><button class="tab" data-m="read">읽기모드</button><span class="spacer"></span><a href="../book/index.html#{c['id']}">책으로</a></div></div>
+<div class="modebar"><div class="wrap"><button class="tab" data-m="orig" aria-selected="true">원본</button><button class="tab" data-m="read">읽기모드</button><span class="spacer"></span><button class="tab" id="fsBtn" type="button">⛶ 전체화면</button><a href="../book/index.html#{c['id']}">책으로</a></div></div>
 <div class="pane on" data-m="orig">{orig}</div><div class="pane readmode" data-m="read">{read}</div>
 {refs}{pager}{MODE_JS}"""
         (OUT / "ch" / f"{c['id']}.html").write_text(page(f"{c['title']} — 웃음학", body, 1, desc=c["lede"] or c["topic"]), encoding="utf-8")

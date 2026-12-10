@@ -4,7 +4,7 @@
   var $ = function (id) { return document.getElementById(id); };
   var flow = $('flow'), clip = $('clip'), bar = $('bar');
   var KEY = 'gl-book-v1';
-  var S = { vol: 'V01', mode: 'orig', fs: 19, device: 'auto', theme: 'paper', chap: null, frac: 0 };
+  var S = { vol: 'V01', mode: 'orig', fs: 19, device: 'auto', theme: 'paper', chap: null, frac: 0, autoFs: false };
   try { Object.assign(S, JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) {}
   var index = [], volData = null, L = { step: 1, pages: 1, starts: [], ids: [] }, page = 0;
 
@@ -135,17 +135,40 @@
     }).join('');
   }
 
+  // ---------- 전체화면 ----------
+  var root = document.documentElement;
+  function isFs() { return !!(document.fullscreenElement || document.webkitFullscreenElement); }
+  function enterFs() {
+    var r = root.requestFullscreen || root.webkitRequestFullscreen;
+    if (r && !isFs()) { try { var p = r.call(root, { navigationUI: 'hide' }); if (p && p.catch) p.catch(function () {}); } catch (e) {} }
+  }
+  function exitFs() {
+    var x = document.exitFullscreen || document.webkitExitFullscreen;
+    if (x && isFs()) { try { var p = x.call(document); if (p && p.catch) p.catch(function () {}); } catch (e) {} }
+  }
+  function toggleFs() { isFs() ? exitFs() : enterFs(); }
+  function syncFsBtn() { $('fsBtn').textContent = isFs() ? '⛶ 전체화면 끄기' : '⛶ 전체화면'; }
+  if (!(root.requestFullscreen || root.webkitRequestFullscreen)) $('fsBtn').hidden = true;
+  $('fsBtn').addEventListener('click', function () { toggleFs(); });
+  document.addEventListener('fullscreenchange', function () { syncFsBtn(); if (isFs()) bar.classList.add('hide'); });
+  document.addEventListener('webkitfullscreenchange', syncFsBtn);
+  $('autoFs').checked = !!S.autoFs;
+  $('autoFs').addEventListener('change', function () { S.autoFs = this.checked; save(); if (S.autoFs) enterFs(); });
+  // 브라우저는 사용자의 터치가 있어야 전체화면을 허락하므로, '항상 전체화면'이면 첫 터치 때 들어간다
+  function maybeAutoFs() { if (S.autoFs && !isFs()) enterFs(); }
+
   // ---------- 입력 ----------
   function next() { go(page + 1); }
   function prev() { go(page - 1); }
   function toggleBar() { bar.classList.toggle('hide'); }
-  $('tapL').addEventListener('click', prev);
-  $('tapR').addEventListener('click', next);
+  $('tapL').addEventListener('click', function () { maybeAutoFs(); prev(); });
+  $('tapR').addEventListener('click', function () { maybeAutoFs(); next(); });
   $('tapM').addEventListener('click', toggleBar);
   document.addEventListener('keydown', function (e) {
     var k = e.key;
     if (k === 'ArrowRight' || k === 'PageDown' || k === ' ' || k === 'ArrowDown') { e.preventDefault(); next(); }
     else if (k === 'ArrowLeft' || k === 'PageUp' || k === 'ArrowUp') { e.preventDefault(); prev(); }
+    else if (k === 'f' || k === 'F') { toggleFs(); }
   });
   var tx = null, ty = null;
   $('stage').addEventListener('touchstart', function (e) { tx = e.touches[0].clientX; ty = e.touches[0].clientY; }, { passive: true });

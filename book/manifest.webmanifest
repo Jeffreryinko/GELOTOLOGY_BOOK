@@ -1,0 +1,11 @@
+{
+  "name": "웃음학 — 책으로 읽기",
+  "short_name": "웃음학",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml"}]
+}
