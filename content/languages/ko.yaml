@@ -1,0 +1,190 @@
+code: ko
+name: 한국어
+native: 한국어
+glyph: 한
+color: "#b4532a"
+speakers: 약 8천만 명
+tagline: 문장 끝에서 뒤집히고, 높임말 하나로 관계가 뒤집히는 언어
+summary: |
+  한국어 유머의 무기는 두 가지다. 하나는 **서술어가 문장 맨 끝에 오는 어순**이다. 듣는 사람은 마지막 어절이 나올 때까지 문장의 뜻을 확정하지 못한다. 그래서 펀치라인이 저절로 끝에 놓이고, 어미 하나만 바꿔도 앞에서 쌓은 기대 전체를 뒤집을 수 있다.
+  다른 하나는 **높임법**이다. 한국어 문장은 내용과 함께 말하는 사람과 듣는 사람의 관계를 표시한다. 그래서 존댓말과 반말을 엇갈리게 쓰거나 높일 대상을 잘못 고르기만 해도 웃음이 생긴다. 여기에 한자어 동음이의어, 소리 나는 대로 적는 한글, 영어 차용어가 더해져 말장난 재료가 아주 많다.
+order_demo:
+  label: 서술어가 끝에 온다 — 마지막 어절까지 뜻이 열려 있다
+  tokens: [나는, 너를, 정말, 진심으로, 사랑…, 하지 않아]
+  punch: 5
+  note: 마지막 어절 '하지 않아'가 나오는 순간 앞의 모든 말이 반대 의미로 다시 읽힌다. 영어라면 부정어(don't)가 동사 앞에 먼저 나와 이런 반전이 어렵다.
+traits:
+  - name: 서술어 문미(SOV) 어순
+    detail: 주어-목적어-서술어 순서라 문장의 성격(긍정·부정·의문·추측)이 맨 끝 어미에서 결정된다.
+    effect: '"~할 줄 알았지?" 같은 끝 뒤집기, 긴 수식 뒤의 허무한 서술어(배소스)가 자연스럽다.'
+  - name: 높임법과 말 단계
+    detail: 해라체·해체·해요체·합쇼체 같은 말 단계와 '-시-' 높임이 모든 문장에 붙는다.
+    effect: 갑자기 반말로 바꾸기, 강아지나 물건에게 극존칭 쓰기, 상사에게 친구 말투 쓰기가 즉시 웃음 장치가 된다.
+  - name: 음절 단위 한글 표기
+    detail: 한 글자가 한 음절이라 소리를 쪼개고 붙이기 쉽다.
+    effect: 삼행시, 초성 퀴즈, 글자 바꾸기 같은 문자 놀이가 대중적이다.
+  - name: 한자어 동음이의어
+    detail: '사과(apple·사과하다), 다리(leg·bridge), 배(배·배·배)처럼 소리가 같은 말이 많다.'
+    effect: 아재개그와 수수께끼의 주 재료.
+  - name: 영어 차용어와 혼합
+    detail: 일상어에 영어가 많이 섞여 있다.
+    effect: '"카톡", "킹콩" 같은 두 언어 사이 말장난이 가능하다.'
+  - name: 의성어·의태어
+    detail: 꾸벅꾸벅, 데굴데굴, 벌떡처럼 소리·모양을 흉내 내는 말이 풍부하다.
+    effect: 몸짓 개그를 말로 옮기거나 리듬을 만들 때 쓴다.
+genres:
+  - {name: 탈춤·판소리의 해학, period: 조선 후기, detail: 말뚝이·방자 같은 하인 인물이 양반을 말로 뒤집는다. 관객과 직접 주고받는 마당 공연.}
+  - {name: 재담, period: 20세기 초, detail: 박춘재 등 경기 재담꾼의 말놀이 공연. 음반으로도 남았다.}
+  - {name: 만담, period: 1930년대~, detail: 신불출 등이 무대와 음반에서 대화형 풍자를 했다. 둘이 주고받는 구조.}
+  - {name: TV 코미디, period: 1970~90년대, detail: 슬랩스틱과 유행어 중심. 이주일, 심형래 등 몸과 캐릭터로 웃기는 시대.}
+  - {name: 공개 코미디, period: 1999~2020 (2023 재개), detail: 개그콘서트로 대표되는 코너 반복 형식. 매주 같은 틀에 변주를 얹는다(콜백).}
+  - {name: 아재개그, period: 2010년대 유행어화, detail: 일부러 썰렁한 동음이의어 말장난. 웃기지 않음이 놀이가 된다.}
+  - {name: 유튜브 상황극·밈, period: 2010년대 후반~, detail: 숏박스·피식대학처럼 일상 말투를 정밀하게 흉내 내는 관찰 코미디, 짤과 밈의 변주.}
+examples:
+  - id: KO-01
+    title: 세상에서 가장 추운 바다
+    type: 전통 수수께끼·아재개그
+    original: "세상에서 가장 추운 바다는? — 썰렁해."
+    roman: "Sesang-eseo gajang chuun badaneun? — Sseolleong-hae."
+    gloss: [[가장 추운 바다, the coldest sea], ["-해(海)", 바다 이름 끝 (동해·황해)], [썰렁해, '(분위기가) 썰렁하다 → 썰렁해']]
+    translation: "What's the coldest sea in the world? — The 'Awkward-Silence Sea.'"
+    fork: [썰렁해, "바다 이름: 썰렁 + 해(海)", "형용사: 썰렁하다 → 썰렁해"]
+    setup: 지리 퀴즈처럼 바다 이름을 묻는다. 듣는 사람은 '북극해' 같은 실제 이름을 떠올린다.
+    pivot: '바다 이름 끝의 "-해(海)"와 말끝 "-해"가 같은 소리라는 점.'
+    punch: '답이 실제 바다가 아니라 "분위기가 썰렁해"가 된다. 게다가 이 농담 자체가 썰렁하다.'
+    why: 소리 겹침(음운 피벗)과 자기 지시가 함께 있다. 답을 듣는 순간의 썰렁함이 답의 내용과 같아서, 듣는 사람이 "썰렁해"라고 반응하면 그 반응이 농담을 완성한다.
+    patterns: [PAT-020, PAT-017]
+    survival: 0
+    survival_note: '바다 이름 접미사와 형용사 어미가 같은 소리인 것은 한국어에만 있다. 영어 번역은 설명이 되어 버린다.'
+  - id: KO-02
+    title: 자동차를 톡 치면
+    type: 아재개그 (두 언어 말장난)
+    original: "자동차를 톡 치면? — 카톡."
+    roman: "Jadongchareul tok chimyeon? — Ka-tok."
+    gloss: [[자동차, car], [톡, '가볍게 치는 소리 (의성어)'], [카톡, '메신저 앱 이름 (KakaoTalk)']]
+    translation: "What do you get when you tap a car? — 'Car-tap' (KakaoTalk, Korea's main messenger)."
+    fork: [카톡, "car(영어) + 톡(의성어)", "메신저 앱 '카카오톡'"]
+    setup: 장면을 묘사하는 질문. 차를 손가락으로 톡 건드리는 그림이 떠오른다.
+    pivot: 영어 car와 한국어 의성어 '톡'을 붙인 소리가 국민 메신저의 줄임말과 같다.
+    punch: 장면 묘사가 갑자기 휴대폰 앱 이름이 된다.
+    why: 듣는 사람이 영어 단어, 의성어, 앱 이름을 동시에 알고 있어야 웃음이 생긴다. 같은 공동체에 속해 있다는 확인이 웃음의 일부다.
+    patterns: [PAT-020]
+    survival: 0
+    survival_note: 영어권에 '카톡'이라는 앱 줄임말이 없으므로 통째로 사라진다.
+  - id: KO-03
+    title: 말뚝이의 '양반' 풀이 (봉산탈춤)
+    type: 전통 연희 대사 (채록본마다 표현이 조금씩 다름)
+    original: |
+      말뚝이: 쉬이— 양반 나오신다아!
+      양반이라고 하니까 노론, 소론, 호조, 병조, 옥당을 다 지내고 삼정승 육판서를 다 지낸 퇴로재상으로 계신 양반인 줄 알지 마시오.
+      개잘량이라는 '양' 자에 개다리소반이라는 '반' 자 쓰는 양반이 나오신단 말이오.
+    roman: "Malttugi: Swii— yangban naosinda-a!"
+    gloss: [[양반, '조선의 지배 계층 (兩班)'], [개잘량, '개의 털가죽으로 만든 깔개'], [개다리소반, '다리가 개 다리처럼 휜 작은 밥상'], [퇴로재상, '벼슬에서 물러난 재상']]
+    translation: "Make way — the yangban (nobles) are coming! Not the kind who held every high office, mind you — I mean 'yang' as in dog-skin rug and 'ban' as in crooked-legged tray."
+    fork: [양반, "兩班: 높은 벼슬의 지배 계층", "개잘'량' + 개다리소'반': 개에 빗댄 물건들"]
+    setup: 하인 말뚝이가 주인을 소개한다. 높은 관직 이름을 줄줄이 늘어놓아 엄청난 인물이 나올 것처럼 기대를 키운다.
+    pivot: '"양반"이라는 두 글자를 각각 다른 낱말에서 따온 글자라고 풀이하는 척하기(민간 어원 놀이).'
+    punch: 양반의 '양'과 '반'이 모두 개와 관련된 하찮은 물건에서 나왔다고 말한다. 공손한 소개가 그대로 욕이 된다.
+    why: 하인이 주인을 직접 욕할 수는 없다. 그래서 '설명'이라는 안전한 형식에 조롱을 담는다. 공연에서는 양반이 화를 내고, 말뚝이가 시치미를 떼며 말을 바꾸는 일이 반복된다. 관객(서민)은 지위가 뒤집히는 것을 보며 웃는다.
+    patterns: [PAT-004, PAT-020, PAT-012]
+    survival: 2
+    survival_note: 글자 풀이의 말장난은 사라지지만, 하인이 공손한 척 주인을 놀리는 구조는 어느 문화에서나 통한다(몰리에르의 하인, 셰익스피어의 광대).
+    lab_cases: [COR-A-002]
+  - id: KO-04
+    title: "아메리카노 나오셨습니다"
+    type: 실제 언어 현상 (사물 높임)
+    original: "고객님, 주문하신 아메리카노 나오셨습니다. 사이즈는 톨이시고요, 가격은 4,500원이십니다."
+    roman: "Gogaengnim, jumunhasin amerikano naosyeotseumnida."
+    gloss: [["나오셨습니다", "나오다 + -시-(높임) + -었- + -습니다"], ["톨이시고요", "톨 + -이- + -시-(높임)"], ["4,500원이십니다", "가격에 높임 '-시-'"]]
+    translation: "Ma'am, your Americano has graciously arrived. Its honorable size is tall, and its esteemed price is 4,500 won."
+    fork: ["-시-", "손님을 높이려는 마음", "결과: 커피·사이즈·가격을 높임"]
+    setup: 손님을 정중히 대하려는 서비스 말투.
+    pivot: 높임 '-시-'가 사람(손님)이 아니라 물건(커피, 가격)에 붙는다.
+    punch: 커피가 '나오시고' 가격이 '-이십니다'가 된다. 공손함이 지나쳐 문법이 엉뚱한 대상을 높인다.
+    why: 실제 매장에서 흔히 들리는 말투라 '사물 존칭'으로 자주 지적되고 패러디된다. 높임법이 문법에 들어 있는 언어라서, 높이는 대상만 잘못 골라도 웃음이 된다. 영어 번역에서 graciously·honorable 같은 말을 넣는 것은 웃음을 살리려고 덧붙인 것이다.
+    patterns: [PAT-019, PAT-008]
+    survival: 1
+    survival_note: 영어에는 문법적 높임이 없어서 과장된 형용사로 바꿔야 한다. 일본어 경어 과잉 패러디와는 잘 대응한다.
+  - id: KO-05
+    title: 삼행시의 배신
+    type: 구성 예시 (삼행시 형식)
+    original: |
+      삼: 삼행시를 지어 보라고 하셔서
+      행: 행복한 마음으로 고민했는데
+      시: 시간이 없어서 못 하겠습니다.
+    roman: "Sam: samhaengsireul… / Haeng: haengbokan… / Si: sigani eopseoseo mot hagetseumnida."
+    gloss: [[삼행시, 'three-line acrostic: 각 줄이 정해진 글자로 시작'], [시간, time]]
+    translation: "S — So you asked me for an acrostic, / H — Happily I thought it over, / T — Time's up, sorry."
+    fork: [시, "세 번째 줄의 첫 글자 (규칙 지키기)", "'시간이 없어서' (규칙을 깨는 고백)"]
+    setup: 삼행시는 각 줄 첫 글자가 정해진 놀이다. 듣는 사람은 세 번째 줄에서 멋진 마무리를 기대한다.
+    pivot: 세 번째 줄도 규칙대로 '시'로 시작한다. 그런데 그 내용이 삼행시를 포기한다는 말이다.
+    punch: 형식은 끝까지 지키면서 내용은 놀이 자체를 거부한다.
+    why: 셋째 줄에서 규칙을 깨는 3의 법칙과, 놀이의 틀을 소재로 삼는 메타 유머가 함께 있다. 예능에서 삼행시가 자주 웃음으로 끝나는 이유는 셋째 줄이 다른 틀로 갈아타는 자리이기 때문이다.
+    patterns: [PAT-002, PAT-017, PAT-001]
+    survival: 3
+    survival_note: '영어 acrostic으로도 재현할 수 있다. 다만 "삼·행·시"가 놀이 이름이자 첫 글자라는 겹침은 한국어에만 있다.'
+  - id: KO-06
+    title: 아무리 먹어도 배부르지 않은 것
+    type: 전통 수수께끼
+    original: "아무리 먹어도 배가 부르지 않는 것은? — 나이."
+    roman: "Amuri meogeodo baega bureuji anneun geoseun? — Nai."
+    gloss: [[먹다, 'eat / (나이를) 먹다 = 나이가 들다 / (욕을) 먹다 / (겁을) 먹다'], [나이, age]]
+    translation: "What can you keep 'eating' and never get full? — Your age. (In Korean, you 'eat' a year when you get older.)"
+    fork: [먹다, "음식을 먹다 (배가 부름)", "나이를 먹다 (나이가 듦)"]
+    setup: 음식에 관한 수수께끼처럼 보인다.
+    pivot: '"먹다"가 나이·욕·겁·마음과도 어울리는 한국어의 연어(짝말).'
+    punch: 답이 음식이 아니라 나이. 배는 안 부르고 나이만 든다는 씁쓸함이 남는다.
+    why: 같은 동사의 다른 짝꿍으로 갈아타는 틀 전환이다. 듣는 사람이 '먹다'의 여러 쓰임을 다 알고 있어서, 답을 듣는 순간 자기가 음식 쪽만 생각했다는 것을 깨닫는다.
+    patterns: [PAT-001, PAT-008]
+    survival: 1
+    survival_note: 영어는 나이를 먹지 않는다. 중국어(吃)·일본어(年を取る는 '잡는다')와 비교해 볼 만하다.
+  - id: KO-07
+    title: 얼죽아
+    type: 신조어 유머
+    original: "얼죽아 — 얼어 죽어도 아이스 아메리카노."
+    roman: "Eol-juk-a — eoreo jugeodo aiseu amerikano."
+    gloss: [[얼어 죽어도, 'even if I freeze to death'], [아(아), '아이스 아메리카노의 줄임 (아아)']]
+    translation: "'Iced-Americano-Even-If-I-Freeze' — for people who drink iced coffee in mid-winter."
+    fork: [얼죽아, "세 글자 줄임말 (무해한 낱말처럼 보임)", "얼어 죽어도 + 아이스: 과장된 고집 선언"]
+    setup: 한겨울에도 아이스 커피만 마시는 사람들을 부르는 말.
+    pivot: 문장 하나를 앞 글자만 따서 세 글자로 압축한다.
+    punch: '"죽어도"라는 과장(PAT-007)과 고집(PAT-018)이 짧은 낱말 하나에 들어간다. 줄임말이라 정체성 표시처럼 쓰인다.'
+    why: 한국어 줄임말 문화(아아, 뜨아, 갑분싸)는 길고 과장된 문장을 짧게 접어 '아는 사람만 아는' 표지로 만든다. 웃음은 과장된 내용과 무심하게 짧은 형식의 대비에서 나온다.
+    patterns: [PAT-007, PAT-018, PAT-030]
+    survival: 1
+    survival_note: 내용(겨울에도 아이스)은 번역되지만 압축의 재미는 사라진다.
+  - id: KO-08
+    title: "못생겨서 죄송합니다"
+    type: 코미디언 유행어 (이주일, 1980년대)
+    original: "못생겨서 죄송합니다."
+    roman: "Motsaenggyeoseo joesonghamnida."
+    gloss: [[못생기다, to be ugly], [죄송합니다, '(아주 공손한) 죄송합니다']]
+    translation: "I apologize for being so ugly."
+    fork: [죄송합니다, "공손한 사과 (합쇼체)", "사과할 일이 아닌 것(외모)에 대한 사과"]
+    setup: 무대에 오르자마자 가장 공손한 말 단계로 사과한다.
+    pivot: 사과할 수 없는 것, 곧 타고난 외모를 사과의 대상으로 삼는다.
+    punch: 관객이 속으로 할 법한 평가를 먼저 말해 버려서, 놀릴 권리를 빼앗고 친밀감을 얻는다.
+    why: 자기를 낮춰 지위를 뒤집는 장치(PAT-004)다. 공손한 형식(합쇼체)과 우스운 내용의 대비가 크다. 연구소의 인물 지도에 1980년대 한국어 대표 창작자로 이주일이 올라 있다.
+    patterns: [PAT-004, PAT-003]
+    survival: 4
+    survival_note: 자기비하 오프닝은 영어 스탠드업에도 흔하다(로드니 데인저필드의 "I don't get no respect"). 공손한 말 단계의 맛만 옅어진다.
+  - id: KO-09
+    title: 갑자기 반말
+    type: 구성 예시 (말 단계 전환)
+    original: |
+      신입: 부장님, 이번 보고서 검토해 주시겠습니까?
+      부장: 응, 줘 봐.
+      신입: 네, 감사합니다. …근데 이거 내가 밤새 쓴 거다. 잘 봐라.
+    roman: "…Geunde igeo naega bamsae sseun geoda. Jal bwara."
+    gloss: [["-겠습니까", '합쇼체 (가장 공손)'], ["-거다 / 봐라", '해라체 (아랫사람에게 쓰는 반말)']]
+    translation: "New hire: 'Sir, would you kindly review this report?' Boss: 'Sure, hand it over.' New hire: 'Thank you, sir. …I stayed up all night on this, kid. Read it properly.'"
+    fork: ["-다 / -라", "말 단계: 신입 → 부장 (반말 = 무례)", "속마음: 밤새운 사람의 당당함"]
+    setup: 회사의 위계가 공손한 말 단계로 분명히 드러난다.
+    pivot: 같은 사람의 말이 마지막 문장에서 가장 낮은 말 단계(해라체)로 떨어진다.
+    punch: 문법 하나가 위계를 뒤집는다. 내용보다 어미가 웃긴다.
+    why: 한국어에서는 말 단계를 바꾸는 것 자체가 사건이다. 영어로 옮기면 'kid'처럼 낱말을 덧붙여야 한다. 그만큼 한국어는 문법이 관계를 실어 나른다.
+    patterns: [PAT-004, PAT-001, PAT-006]
+    survival: 1
+    survival_note: 영어에는 말 단계가 없어 어휘로 바꿔야 한다. 독일어 Sie→du, 프랑스어 vous→tu 전환과 짝을 이룬다.
+compare_notes: |
+  한국어의 '썰렁하다', 일본어의 '寒い(사무이, 춥다)', 중국어의 '冷笑话(렁샤오화, 차가운 농담)'처럼 동아시아 세 언어는 모두 실패한 말장난을 '춥다'고 말한다. [비교표](compare.html)에서 자세히 다룬다.

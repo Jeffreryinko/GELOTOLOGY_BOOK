@@ -1,0 +1,163 @@
+code: de
+name: 독일어
+native: Deutsch
+glyph: ß
+color: "#3f3f3f"
+speakers: 약 1억 3천만 명
+tagline: 동사를 끝까지 숨기고 낱말을 끝없이 이어 붙이는 언어
+summary: |
+  독일어는 **동사를 문장 끝으로 보내는** 경우가 많다. 조동사와 본동사가 문장을 양쪽에서 감싸는 '문장 괄호(Satzklammer)' 구조와, 종속절에서 동사가 맨 끝에 오는 규칙 때문이다. 듣는 사람은 끝까지 가야 무슨 일이 일어났는지 안다. 마크 트웨인은 이것을 두고 독일어 문장에 뛰어든 사람은 "동사를 입에 물고" 대서양 건너편에서야 다시 나타난다고 놀렸다.
+  또 낱말을 이어 붙여 **아주 긴 합성어**를 만들 수 있다. 그리고 "Treffen sich zwei…(둘이 만나는데…)"처럼 형식이 정해진 짧은 농담 **비츠(Witz)** 가 있다. 프로이트가 『농담과 무의식의 관계』(1905)를 쓸 만큼 농담을 분석하는 전통도 깊다. 남의 불행을 보고 느끼는 기쁨(Schadenfreude)과 교수대의 유머(Galgenhumor)는 다른 언어들이 그대로 빌려 쓰는 낱말이 되었다.
+order_demo:
+  label: 문장 괄호 — 동사가 끝에 와야 사건이 확정된다
+  tokens: [Ich, habe, gestern, mit meinem Onkel, "…sehr lange…", telefoniert]
+  punch: 5
+  note: "조동사 habe(했다)가 앞에 오고 본동사 telefoniert(통화했다)는 맨 끝에 온다. 그 사이에 무엇을 넣든 듣는 사람은 끝까지 기다려야 한다."
+traits:
+  - name: 문장 괄호와 동사 문미
+    detail: '"Ich habe … gesehen", 종속절 "…, weil er müde war".'
+    effect: 마지막 동사로 문장 전체를 뒤집는 반전, 긴 기다림 자체의 웃음.
+  - name: 합성어
+    detail: '낱말을 무한히 이어 붙인다 (Donaudampfschifffahrtsgesellschaftskapitän).'
+    effect: 낱말 길이 놀이, 새 합성어로 상황 꼬집기.
+  - name: 명사 대문자 표기
+    detail: 모든 명사의 첫 글자를 대문자로 쓴다.
+    effect: '글로 쓴 말장난에서 대소문자 하나로 품사와 뜻이 갈린다.'
+  - name: Sie / du
+    detail: 공손한 Sie와 친한 du.
+    effect: '"du로 바꾸자(duzen)"는 제안 자체가 사건이다.'
+  - name: 비츠(Witz) 형식
+    detail: 'Treffen sich zwei…, Fritzchen-Witze, Ostfriesenwitze 같은 틀.'
+    effect: 틀만 들어도 농담인 줄 안다. 틀이 셋업을 대신한다.
+genres:
+  - {name: 카니발·뷔텐레데, period: 중세~, detail: '사육제 기간 "통(Bütt)" 위에서 하는 운율 풍자 연설.'}
+  - {name: 바이마르 카바레, period: 1920년대, detail: 베를린 카바레의 정치 풍자. 나치 집권 뒤 탄압.}
+  - {name: 비츠 문화, period: 19~20세기, detail: '유대계 농담 전통, 프로이트의 농담 연구(1905).'}
+  - {name: 하인츠 에르하르트, period: 1950~60년대, detail: 말장난과 엉뚱한 운율 시로 전후 서독을 웃긴 코미디언.}
+  - {name: 로리오, period: 1970년대~, detail: '부부·관료·중산층의 예절을 아주 진지하게 무너뜨리는 스케치와 만화.'}
+  - {name: 코미디 TV·스탠드업, period: 1990년대~, detail: 민영 방송 개국 뒤 영미식 코미디가 확산.}
+examples:
+  - id: DE-01
+    title: 사냥꾼 둘이 만난다
+    type: '최소 비츠 (Treffen sich zwei… 형식)'
+    original: "Treffen sich zwei Jäger. Beide tot."
+    roman: "[ˈtʁɛfn̩ zɪç tsvaɪ̯ ˈjɛːɡɐ ˈbaɪ̯də toːt]"
+    gloss: [[treffen sich, '서로 만나다 / 서로 맞히다'], [zwei Jäger, 사냥꾼 둘], [beide tot, 둘 다 죽음]]
+    translation: "사냥꾼 둘이 만났다(=서로 맞혔다). 둘 다 죽었다."
+    fork: [treffen, "만나다 (농담의 시작 공식)", "맞히다 (총을 쏴서 명중)"]
+    setup: '"Treffen sich zwei…"는 독일어 농담의 시작 공식이다. 듣는 사람은 둘이 만나 나누는 대화를 기다린다.'
+    pivot: 'treffen은 "만나다"이자 "(총알이) 맞히다"다. 사냥꾼이라는 낱말이 둘째 뜻을 깨운다.'
+    punch: '대화는 없다. 두 낱말 "Beide tot(둘 다 죽음)"로 끝난다.'
+    why: '틀(공식) 자체를 소재로 삼는다. 대화가 이어질 것이라는 기대를 가장 짧게 끊는 반(反)농담이다. 독일어 "가장 짧은 농담" 목록에 자주 오른다.'
+    patterns: [PAT-020, PAT-001, PAT-026, PAT-013]
+    survival: 1
+    survival_note: '영어 meet/hit도, 한국어 만나다/맞히다도 겹치지 않는다. 블랙 유머의 짧음만 남는다.'
+  - id: DE-02
+    title: 대서양 건너편의 동사
+    type: '수필 (마크 트웨인 「끔찍한 독일어」, 1880)'
+    original: "Whenever the literary German dives into a sentence, that is the last you are going to see of him till he emerges on the other side of his Atlantic with his verb in his mouth."
+    roman: ""
+    gloss: [[dives into, 뛰어들다], [emerges, 떠오르다], [with his verb in his mouth, 동사를 입에 문 채]]
+    translation: "독일 문인이 문장 속으로 뛰어들면, 그가 자기 대서양 반대편에서 동사를 입에 물고 떠오를 때까지는 그 모습을 다시 볼 수 없다."
+    fork: ["verb in his mouth", "문법 사실: 동사가 문장 끝에 온다", "그림: 다이빙 선수가 물고기 대신 동사를 물고 나온다"]
+    setup: 영어 사용자의 독일어 학습기. 문장을 바다에 비유한다.
+    pivot: 문법 규칙(동사 문미)을 몸으로 하는 모험으로 바꾼다.
+    punch: 동사를 입에 문 다이버라는 그림.
+    why: '독일어 구조를 바깥에서 관찰한 과장(PAT-007)과 시각적 은유다. 한국어 화자에게는 "우리말도 동사가 끝인데?"라는 또 다른 웃음이 생긴다.'
+    patterns: [PAT-007, PAT-011]
+    survival: 4
+    survival_note: '영어 원문이고 내용이 개념적이라 잘 옮겨진다.'
+  - id: DE-03
+    title: 도나우 증기선 회사 선장
+    type: 합성어 놀이
+    original: "Donaudampfschifffahrtsgesellschaftskapitän"
+    roman: "Donau·dampf·schiff·fahrts·gesellschafts·kapitän"
+    gloss: [[Donau, 도나우강], [Dampf, 증기], [Schiff, 배], [Fahrt, 운항], [Gesellschaft, 회사], [Kapitän, 선장]]
+    translation: "도나우·증기·선박·운항·회사·선장"
+    fork: ["…kapitän", "문법: 정상적인 합성어 하나", "놀이: 아이들이 '…의 모자', '…의 모자 단추'를 계속 붙인다"]
+    setup: 한 낱말로 쓴 직함.
+    pivot: 독일어는 띄어 쓰지 않고 이어 붙인다. 이론상 끝이 없다.
+    punch: '아이들은 여기에 "-mütze(모자)", "-mützenknopf(모자 단추)"를 계속 붙이며 누가 더 길게 말하는지 겨룬다.'
+    why: 문법 규칙을 극단까지 밀어붙이는 귀류법적 놀이(PAT-025)이자 목록 늘리기(PAT-014)다. 웃음은 길어질수록 커지고 숨이 찰 때 터진다.
+    patterns: [PAT-025, PAT-014, PAT-007]
+    survival: 2
+    survival_note: '한국어도 "도나우강증기선운항회사선장"처럼 붙여 쓸 수는 있지만, 띄어쓰기 규칙을 어기는 느낌이라 맛이 다르다.'
+  - id: DE-04
+    title: 아프리카 동물 세 가지
+    type: '프리츠헨 비츠 (Fritzchen-Witz)'
+    original: |
+      Lehrerin: „Fritzchen, nenne mir drei Tiere aus Afrika!"
+      Fritzchen: „Zwei Löwen und ein Elefant."
+    roman: "Lehrerin: Fritzchen, nenne mir drei Tiere aus Afrika! — Fritzchen: Zwei Löwen und ein Elefant."
+    gloss: [[nenne mir, '말해 보렴'], [drei Tiere, 동물 세 가지(세 마리)], [zwei Löwen, 사자 두 마리], [ein Elefant, 코끼리 한 마리]]
+    translation: "선생님: 프리츠헨, 아프리카 동물 세 가지를 말해 보렴! / 프리츠헨: 사자 두 마리랑 코끼리 한 마리요."
+    fork: ["drei Tiere", "질문의 뜻: 동물 세 종류", "글자 그대로: 동물 세 마리"]
+    setup: 학교 수업의 흔한 질문.
+    pivot: 'drei Tiere는 "세 종류"로도 "세 마리"로도 읽힌다.'
+    punch: 아이가 틀리지는 않았다. 다만 질문의 의도를 글자 그대로 받아들였다.
+    why: '문자 그대로의 오해(PAT-008). "꼬마 아무개" 농담(한국어 참새 시리즈, 스페인어 하이미토, 러시아어 보보치카)은 언어마다 있고, 아이가 어른의 질문 규칙을 엉뚱하게 지키는 구조가 공통이다.'
+    patterns: [PAT-008, PAT-015]
+    survival: 5
+    survival_note: '한국어로도 "동물 세 가지" / "세 마리"로 그대로 통한다.'
+  - id: DE-05
+    title: 월요일의 교수대
+    type: '교수대의 유머 (프로이트 「유머」, 1927에 인용된 예)'
+    original: '„Na, die Woche fängt gut an."  (월요일에 교수대로 끌려가는 죄수의 말)'
+    roman: "[na di ˈvɔxə fɛŋt ɡuːt an]"
+    gloss: [[die Woche, 한 주], [fängt … an, 시작하다], [gut, 잘, 좋게]]
+    translation: "\"허, 이번 주 시작 한번 좋구먼.\" (월요일에 교수대로 끌려가는 죄수)"
+    fork: ["fängt gut an", "평범한 월요일 인사말", "이번 주가 없을 사람의 말"]
+    setup: 월요일 아침, 사형수가 교수대로 끌려간다.
+    pivot: '곧 죽을 사람이 "이번 주"라는 앞날을 이야기한다.'
+    punch: 가장 끔찍한 상황을 평범한 월요일 투정으로 축소한다(과소표현).
+    why: '프로이트는 이것을 유머의 핵심 예로 들었다. 자아가 현실의 고통에 굴복하지 않고 "봐, 세상은 이렇게 위험해 보여도 어린애 장난일 뿐이야"라고 말하는 태도라는 것이다. 과소표현(PAT-013)과 블랙 코미디(PAT-026).'
+    patterns: [PAT-026, PAT-013, PAT-003]
+    survival: 5
+    survival_note: 상황과 태도의 유머라서 그대로 번역된다.
+  - id: DE-06
+    title: 노크하는 샐러드
+    type: '칼라우어 (Kalauer, 일부러 썰렁한 말장난)'
+    original: "Was ist grün und klopft an die Tür? — Ein Klopfsalat."
+    roman: "[vas ɪst ɡʁyːn ʊnt klɔpft an diː tyːɐ̯] — [aɪ̯n ˈklɔpfzalaːt]"
+    gloss: [[grün, 초록], [klopft an die Tür, 문을 두드린다], [Kopfsalat, '결구 상추 (Kopf 머리 + Salat)'], [Klopfsalat, '"두드리다(klopfen)" + 상추']]
+    translation: "초록색이고 문을 두드리는 건? — 똑똑상추(Klopfsalat, 원래는 Kopfsalat 결구 상추)."
+    fork: [Klopfsalat, "Kopfsalat: 실제 채소 이름", "klopfen: 두드리다 (글자 하나 l 추가)"]
+    setup: 사물 수수께끼.
+    pivot: 'Kopfsalat(상추)에 l 하나를 넣으면 klopfen(두드리다)이 된다.'
+    punch: 문을 두드리는 상추라는 엉뚱한 그림.
+    why: '독일어에서 이런 썰렁한 말장난을 따로 "칼라우어"라고 부른다. 한국어 "아재개그", 일본어 "오야지 개그"와 같은 자리다.'
+    patterns: [PAT-020]
+    survival: 0
+    survival_note: '영어 knock-knock의 lettuce와 우연히 같은 채소다(EN-03).'
+  - id: DE-07
+    title: 사다리를 들고 장 보러
+    type: '지역 농담 (오스트프리젠 비츠, 1970년대 유행)'
+    original: "Warum nimmt ein Ostfriese eine Leiter mit in den Supermarkt? — Weil die Preise gestiegen sind."
+    roman: ""
+    gloss: [[Ostfriese, '동프리슬란트(북해 연안) 사람'], [Leiter, 사다리], [die Preise sind gestiegen, '물가가 올랐다 (steigen = 오르다, 올라가다)']]
+    translation: "동프리슬란트 사람은 왜 사다리를 들고 마트에 갈까? — 물가가 '올라갔으니까'."
+    fork: [gestiegen, "경제: 가격이 올랐다", "공간: 위로 올라갔다 (그래서 사다리)"]
+    setup: '특정 지역 사람이 "왜 이상한 행동을 하는가"를 묻는 고정 형식.'
+    pivot: 'steigen(오르다)을 가격이 아니라 높이로 받아들인다.'
+    punch: 사다리라는 소품이 비유를 글자 그대로 실현한다.
+    why: '문자적 오해(PAT-008). 지역 농담은 "바보 같은 이웃" 틀(벨기에 농담, 한국의 특정 지역 사투리 농담)이 언어마다 있다. 대상 집단을 낮추는 우월 이론(THY-002)의 사례이고, 지금은 차별 논란도 함께 따른다.'
+    patterns: [PAT-008, PAT-027]
+    survival: 4
+    survival_note: '"물가가 오르다"는 한국어도 같아서 그대로 통한다.'
+  - id: DE-08
+    title: 아침 달걀 (로리오)
+    type: 'TV 스케치 (로리오 「아침 달걀(Das Frühstücksei)」, 1978) — 내용 요약'
+    original: "(대사 인용 대신 구조 요약) 아침 식탁의 남편이 '달걀이 너무 단단하다'고 말한다. 아내는 4분 30초 삶았다고 한다. 남편은 4분이어야 한다며, 그건 '느낌으로' 아는 것이라고 고집한다. 대화는 끝없이 공손하게 이어지며 커진다."
+    roman: ""
+    gloss: [[Frühstücksei, 아침 식사용 삶은 달걀], [Gefühl, 느낌]]
+    translation: "부부의 아침 식탁 대화 — 달걀 삶는 시간을 둘러싼 끝없는 공손한 말다툼."
+    fork: ["4분 / 4분 30초", "사소한 차이 (달걀)", "결혼 생활의 권력 다툼 (말하지 않은 진짜 주제)"]
+    setup: 평범한 아침 식탁. 둘 다 존댓말처럼 예의 바르다.
+    pivot: 30초 차이를 두고 남편이 '느낌'이라는 반박할 수 없는 논리를 고집한다.
+    punch: 대화가 해결되지 않은 채, 예의를 지키는 말투로 점점 커진다.
+    why: '캐릭터 집착(PAT-018)과 사소한 일의 과장(PAT-007). 독일 중산층의 예절과 정확성 집착을 무표정으로 비춘다. 로리오는 연구소 인물 지도의 1970년대 독일어 칸에 올라 있다.'
+    patterns: [PAT-018, PAT-003, PAT-015]
+    survival: 4
+    survival_note: 상황 코미디라서 잘 옮겨진다. 독일어의 공손한 말투 결은 일부 옅어진다.
+compare_notes: |
+  독일어와 한국어는 **동사가 끝에 오는** 구조가 닮았다. 그래서 둘 다 마지막 말로 반전을 주기 쉽다. 차이도 있다. 한국어는 어미가 그 일을 하고, 독일어는 종속절 동사나 분리 동사의 앞 철자(an-, auf-)가 끝에서 뜻을 정한다.

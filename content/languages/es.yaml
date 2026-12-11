@@ -1,0 +1,151 @@
+code: es
+name: 스페인어
+native: Español
+glyph: Ñ
+color: "#b5651d"
+speakers: 약 5억 명
+tagline: 동사 하나가 열 가지 얼굴을 갖는, 대화와 말재간의 언어
+summary: |
+  스페인어 동사는 사람·수·시제·법에 따라 형태가 크게 바뀐다. 그래서 **한 형태가 여러 동사의 형태와 겹치는** 일이 생긴다. "nada"는 '아무것도 아니다'라는 낱말이면서 동시에 '헤엄친다(nadar)'의 3인칭 형태다. 주어를 생략하는 언어라서 누가 한 말인지가 동사 어미에만 남는다. 이것도 엇갈린 해석의 재료가 된다.
+  스페인어 세계는 넓다. 멕시코의 **알부르(albur, 이중 의미 말싸움)**, 아르헨티나의 룬파르도(은어), 스페인의 '엘 콜모(el colmo, ~의 극치)' 수수께끼처럼 지역마다 웃음 문법이 다르다. 문학으로는 피카레스크 소설과 세르반테스의 『돈키호테』가 근대 희극 소설의 문을 열었다.
+order_demo:
+  label: 동사 형태 겹침 — 낱말 하나가 대답이자 동작
+  tokens: ["¿Qué", le dijo, un pez, a otro, "?", Nada]
+  punch: 5
+  note: "'Nada'는 '아무 말도 안 했다'(nada = nothing)이면서 '(물고기가) 헤엄친다'(nadar의 3인칭 단수)다."
+traits:
+  - name: 풍부한 동사 활용
+    detail: '한 동사가 수십 가지 형태로 바뀐다.'
+    effect: '활용형이 다른 낱말과 우연히 겹친다 (nada, como = 먹는다/~처럼).'
+  - name: 주어 생략(pro-drop)
+    detail: '"Camino"만으로 "나는 걷는다".'
+    effect: 동사 하나로 된 펀치라인, 화자를 헷갈리게 하는 말장난.
+  - name: 문법적 성과 지소사
+    detail: '-ito/-ita를 붙여 작고 귀엽게 만든다 (Jaime → Jaimito).'
+    effect: '귀여운 이름 자체가 장르 표지가 된다 (꼬마 하이미토).'
+  - name: 지역 변이
+    detail: '같은 낱말이 나라마다 다른 뜻 (속어 차이).'
+    effect: '나라 간 오해 농담, 멕시코 알부르처럼 지역 전용 말재간.'
+  - name: 관용구의 풍부함
+    detail: '"seguir la corriente"(물살을 따르다 = 맞장구치다).'
+    effect: '관용구를 글자 그대로 읽는 "el colmo" 수수께끼.'
+genres:
+  - {name: 피카레스크 소설, period: 16세기, detail: '『라사리요 데 토르메스』(1554) — 하인 소년이 주인을 차례로 겪으며 위선을 폭로.'}
+  - {name: 세르반테스, period: 17세기 초, detail: '『돈키호테』(1605·1615) — 기사도 소설 패러디. 이상주의자와 현실주의자 2인조(돈키호테·산초).'}
+  - {name: 케베도의 풍자, period: 17세기, detail: 날카로운 말장난과 독설. 많은 일화가 전설로 붙어 다닌다.}
+  - {name: 칸틴플라스, period: 1930~70년대 멕시코, detail: '아무 내용 없이 말을 끝없이 이어 가는 화술. 스페인 왕립 학술원(RAE) 사전에 "cantinflear"가 올라 있다.'}
+  - {name: 체스피리토, period: 1970년대 멕시코, detail: '「엘 차보 델 오초」 — 중남미 전역에서 재방송된 시트콤.'}
+  - {name: 스탠드업·모놀로고, period: 2000년대~, detail: '스페인 "El Club de la Comedia"(1999~) 등.'}
+examples:
+  - id: ES-01
+    title: 물고기가 다른 물고기에게
+    type: 전통 어린이 수수께끼
+    original: "¿Qué le dijo un pez a otro? — Nada."
+    roman: "[ke le ˈdixo un peθ a ˈotɾo] — [ˈnaða]"
+    gloss: [[le dijo, 그에게 말했다], [un pez, 물고기 한 마리], [nada, '아무것도 (nothing) / 헤엄친다 (nadar 3인칭)']]
+    translation: "물고기가 다른 물고기한테 뭐라고 했게? — 아무 말도(Nada) 안 했지. / 헤엄쳤지(Nada)."
+    fork: [Nada, "대명사: 아무것도 아니다", "동사: 헤엄친다 (nadar)"]
+    setup: 동물 대화 수수께끼. 재치 있는 대사를 기대하게 한다.
+    pivot: '"nada"가 대답의 내용(아무 말도)이자 물고기의 동작(헤엄친다).'
+    punch: 물고기는 말을 못 하니 '아무 말도 안 했다'가 맞고, 물고기니까 '헤엄쳤다'도 맞다.
+    why: 동사 활용형과 다른 낱말이 우연히 겹치는 스페인어 특유의 말장난이다. 답이 한 낱말이라 펀치가 아주 짧다.
+    patterns: [PAT-020, PAT-008]
+    survival: 0
+    survival_note: '번역 불가. 한국어로는 "물고기가 화나면? 어(魚)이없다" 같은 식으로 새로 짜야 한다.'
+  - id: ES-02
+    title: 둘이 가다가 가운데가 넘어진다
+    type: 전통 부조리 농담
+    original: "Van dos y se cae el del medio."
+    roman: "[ban dos i se ˈkae el del ˈmeðjo]"
+    gloss: [[van dos, 둘이 간다], [se cae, 넘어진다], [el del medio, 가운데 사람]]
+    translation: "둘이 걸어가다가 가운데 사람이 넘어졌다."
+    fork: ["el del medio", "문장 안의 사실: 둘이 걷고 있다", "불가능한 존재: 둘 사이의 '가운데 사람'"]
+    setup: 이야기의 시작처럼 들린다.
+    pivot: 둘뿐인데 '가운데 사람'이 있다.
+    punch: 논리가 한 문장 안에서 무너진다. 듣는 사람이 머릿속으로 사람 수를 세는 순간 웃음이 난다.
+    why: '부조리(PAT-005). 스페인어권에서 "가장 짧고 바보 같은 농담"으로 전해지는 유명한 한 줄이다. 셋업과 펀치가 한 문장에 들어 있다.'
+    patterns: [PAT-005, PAT-001]
+    survival: 5
+    survival_note: 논리 구조라서 어느 언어로든 통한다.
+  - id: ES-03
+    title: 흰 카네이션과 붉은 장미 (케베도 일화)
+    type: '전설적 일화 (17세기, 사실 여부 미확인)'
+    original: "Entre el clavel blanco y la rosa roja, su majestad escoja."
+    roman: "[… su maxesˈtað esˈkoxa]  ↔  [… su maxesˈtað es ˈkoxa]"
+    gloss: [[clavel blanco, 흰 카네이션], [rosa roja, 붉은 장미], [su majestad escoja, '폐하께서 고르소서'], [es coja, '다리를 전다']]
+    translation: "'흰 카네이션과 붉은 장미 중에, 폐하께서 고르소서(escoja).' = '…폐하는 다리를 저신다(es coja).'"
+    fork: [escoja, "escoger(고르다)의 접속법: 고르소서", "es coja: (왕비는) 다리를 전다"]
+    setup: '케베도가 다리를 저는 왕비에게 "그녀가 다리를 전다"고 면전에서 말할 수 있느냐는 내기를 했다고 전한다. 그는 꽃 두 송이를 들고 왕비 앞에 섰다.'
+    pivot: 'escoja(고르소서)를 끊어 읽으면 es coja(다리를 전다)가 된다.'
+    punch: 공손한 선택 권유가 그대로 금기의 말이 된다. 왕비는 꽃을 고를 수밖에 없다.
+    why: '공손한 형식 속에 금기를 숨기는 말장난이다(PAT-028, PAT-006). 한국 탈춤의 말뚝이(KO-03)처럼 권력자를 면전에서 놀린다. 다만 이 이야기는 기록이 아니라 구전 일화다.'
+    patterns: [PAT-020, PAT-006, PAT-012]
+    survival: 0
+    survival_note: '낱말 경계를 다시 자르는 말장난이라 번역 불가 (프랑스어 Jonathan과 같은 구조).'
+  - id: ES-04
+    title: 하이미토의 동사 변화
+    type: '꼬마 하이미토 농담 (chistes de Jaimito)'
+    original: |
+      Profesora: Jaimito, conjuga el verbo «caminar» en presente.
+      Jaimito: Yo camino, tú caminas, él camina…
+      Profesora: ¡Más rápido!
+      Jaimito: Yo corro, tú corres, él corre…
+    roman: ""
+    gloss: [[conjuga, '(동사를) 활용해 보렴'], [caminar, 걷다], [más rápido, '더 빨리'], [correr, 달리다]]
+    translation: "선생님: 하이미토, '걷다' 동사를 현재형으로 활용해 보렴. / 하이미토: 나는 걷는다, 너는 걷는다, 그는 걷는다… / 선생님: 더 빨리! / 하이미토: 나는 달린다, 너는 달린다, 그는 달린다…"
+    fork: ["¡Más rápido!", "선생님의 뜻: 더 빨리 말해라 (말하는 속도)", "하이미토의 해석: 더 빨리 움직여라 (걷기 → 달리기)"]
+    setup: 동사 활용 연습이라는 흔한 수업 장면.
+    pivot: '"더 빨리!"가 말하기 속도가 아니라 동사의 내용(걷기)에 적용된다.'
+    punch: 걷기가 달리기로 바뀐다. 문법 연습이 운동이 된다.
+    why: '문자 그대로의 오해(PAT-008). 동사 활용 연습이 수업의 기본인 스페인어 학교 문화에서 나온 농담이다. 꼬마 하이미토는 독일어 프리츠헨, 한국어 참새 시리즈 같은 "버릇없는 아이" 틀의 스페인어판이다.'
+    patterns: [PAT-008, PAT-002]
+    survival: 4
+    survival_note: '한국어로 "걷는다, 걷는다… 더 빨리! 뛴다, 뛴다…"로 재현된다.'
+  - id: ES-05
+    title: 전기 기술자의 극치
+    type: "'el colmo(~의 극치)' 수수께끼 형식"
+    original: "¿Cuál es el colmo de un electricista? — Que su mujer se llame Luz y sus hijos le sigan la corriente."
+    roman: ""
+    gloss: [[el colmo, '극치, 더할 나위 없는 지경'], [Luz, '여자 이름 루스 / 빛, 전기'], [seguir la corriente, '맞장구치다 (글자 그대로: 전류를 따르다)']]
+    translation: "전기 기술자에게 최악(극치)은? — 아내 이름이 루스(빛)이고 아이들이 맞장구만 치는(전류를 따르는) 것."
+    fork: ["Luz / corriente", "가족 이야기: 아내 이름, 아이들 태도", "전기 용어: 빛, 전류"]
+    setup: '"아무개의 극치는?"이라는 고정 질문. 직업과 관련된 말장난이 올 것을 예고한다.'
+    pivot: '흔한 여자 이름 Luz(빛)와 관용구 seguir la corriente(전류를 따르다 = 맞장구치다).'
+    punch: 집에서도 전기에 둘러싸인 기술자. 말장난이 두 번 겹친다.
+    why: '형식이 고정되어 있어 직업마다 끝없이 만든다(PAT-002). 두 번째 말장난이 첫 번째를 확인하며 웃음을 키운다.'
+    patterns: [PAT-020, PAT-002]
+    survival: 0
+    survival_note: '번역하면 설명이 된다.'
+  - id: ES-06
+    title: 산초의 속담 폭포
+    type: '소설 (세르반테스 『돈키호테』, 1605·1615) — 장면 요약'
+    original: "(산초 판사는 대화마다 속담을 줄줄이 늘어놓고, 돈키호테는 그만하라고 꾸짖는다.) 예: «Al buen callar llaman Sancho.»"
+    roman: "[al bwen kaˈʎaɾ ˈʎaman ˈsantʃo]"
+    gloss: [[al buen callar, '잘 입 다무는 것을'], [llaman Sancho, '산초(성인 = 거룩하다)라 부른다'], [refranes, 속담들]]
+    translation: "(산초는 말할 때마다 속담을 쏟아 낸다.) 소설에도 나오는 옛 속담 '입을 잘 다무는 걸 산초라 부른다' — 그런데 그 이름을 가진 산초는 입을 다물 줄 모른다."
+    fork: ["Sancho", "속담 속 Sancho: santo(거룩한)의 옛말 계열", "말하는 사람의 이름: 수다쟁이 산초"]
+    setup: 이상주의자 기사와 현실적인 종자의 여행.
+    pivot: 산초는 상황에 맞든 안 맞든 속담을 줄줄이 꿰어 낸다.
+    punch: '침묵을 칭찬하는 속담이 하필 세상에서 가장 수다스러운 종자의 이름을 달고 있다.'
+    why: '목록 나열(PAT-014)과 캐릭터 집착(PAT-018), 그리고 말과 행동의 아이러니(PAT-012). 키 크고 마른 이상주의자와 작고 뚱뚱한 현실주의자라는 2인조는 이후 희극 2인조의 원형이 되었다.'
+    patterns: [PAT-014, PAT-018, PAT-012]
+    survival: 3
+    survival_note: '속담 폭포는 번역되지만, 속담 속 이름 놀이는 각주가 필요하다.'
+  - id: ES-07
+    title: "거기에 디테일이 있다 (칸틴플라스)"
+    type: '화술 유형 (칸틴플라스) — 구성 예시'
+    original: |
+      — Pues, mire usted, la cosa es que… ¿cómo le diré? No es que sí, pero tampoco es que no, porque, fíjese, ahí está el detalle.
+    roman: ""
+    gloss: [[mire usted, '보세요, 그러니까'], [no es que sí, '그렇다는 건 아니고'], [tampoco es que no, '아니라는 것도 아니고'], [ahí está el detalle, '거기에 핵심(디테일)이 있다']]
+    translation: "\"그러니까 말이죠, 문제는… 어떻게 말할까요? 그렇다는 건 아니고, 그렇다고 아니라는 것도 아니에요. 왜냐하면, 보세요, 바로 거기에 핵심이 있거든요.\""
+    fork: ["ahí está el detalle", "형식: 핵심을 짚는 결론", "내용: 아무 핵심도 없음"]
+    setup: 질문에 답해야 하는 상황 (주로 경찰·판사·관리 앞).
+    pivot: 접속사와 맞장구만 이어 붙여 말은 계속 나오는데 내용이 생기지 않는다.
+    punch: '마지막 "바로 거기에 핵심이 있다"는 결론처럼 들리지만, 앞에 핵심이 없다.'
+    why: '의미 없는 장광설 연막(PAT-024). 칸틴플라스의 캐릭터는 권력 앞에서 말로 빠져나가는 가난한 사람이었다. "Ahí está el detalle"는 그의 1940년 영화 제목이기도 하다. 위 대사는 그 화술을 보여 주려고 새로 쓴 예시다.'
+    patterns: [PAT-024, PAT-012]
+    survival: 3
+    survival_note: '정치인 화법 흉내로 어느 언어로든 재현된다. 원조의 멕시코 서민 말투는 옅어진다.'
+compare_notes: |
+  스페인어의 '꼬마 하이미토', 독일어의 '프리츠헨', 러시아어의 '보보치카', 한국어의 '참새 시리즈'·'최불암 시리즈'처럼, 거의 모든 언어에 **이름 붙은 농담 캐릭터 시리즈**가 있다. 캐릭터 이름만 들어도 틀이 켜진다.

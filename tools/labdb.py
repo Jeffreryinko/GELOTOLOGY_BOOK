@@ -4,6 +4,10 @@ lab.json 은 GELOTOLOGY LAB 의 전체 내보내기(사례·문헌·개념·이�
 내부 운영 기록(control)을 뺀 것입니다. 이 모듈은 build.py 에서 불러 씁니다.
 """
 import collections, html, json, math, re
+
+import art
+
+TENSION = art.tension_curve()
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -414,7 +418,7 @@ def build_cases(OUT, page, chs_by_id, case_ch):
 <h1>{esc(c['title'])}</h1><p class="lede">{esc(c['summary'] or '')}</p>
 <div class="tags">{epi_badge(c['epistemic_type'])} <span class="badge">{esc(NATURE.get(c.get('record_nature'), c.get('record_nature') or ''))}</span> <span class="badge">등급 {esc(c.get('tier') or '')}</span>
 {f'<a class="badge" href="../divisions/index.html#{dv["division_id"]}">{esc(dv["name_ko"])}</a>' if dv else ''}</div></div>
-<div class="dbwrap">{guess}
+<div class="dbwrap"><figure class="figbox">{TENSION}<figcaption>웃음의 일반적인 긴장 곡선. 아래 기록과 18축 해부는 이 곡선의 각 지점을 쪼개 본 것이다.</figcaption></figure>{guess}
 <h2>장면 기록</h2><dl class="facts">{facts}</dl>
 <h2>18축 해부 <small class="sub">UHN · 웃음을 18개 측면으로 쪼개 적은 표</small></h2>
 <p class="sub">칸의 색은 그 내용이 어떻게 얻어졌는지를 뜻합니다: <span class="ax-chip ax-observed">관찰</span> <span class="ax-chip ax-reported">보고</span> <span class="ax-chip ax-inferred">추론</span> <span class="ax-chip ax-unverified">미확인</span></p>

@@ -1,0 +1,155 @@
+code: fr
+name: 프랑스어
+native: Français
+glyph: É
+color: "#2f5d8a"
+speakers: 약 3억 명
+tagline: 낱말 경계가 녹아 붙는 소리 — 칼랑부르와 에스프리의 언어
+summary: |
+  프랑스어는 **철자에는 있지만 읽지 않는 글자**가 많다. 그리고 앞 낱말의 끝소리를 뒤 낱말에 이어 붙이는 **리에종(liaison)과 앙셰느망(enchaînement)** 때문에, 말로 들으면 낱말 사이의 경계가 녹아 버린다. "jaune attend(노랑이 기다린다)"와 "Jonathan(조나탕)"이 같은 소리가 되는 이유다. 이렇게 소리가 겹치는 말장난을 **칼랑부르(calembour)** 라고 한다.
+  또 하나의 전통은 **에스프리(esprit, 재치)** 다. 살롱 문화에서 다듬어진 날카로운 한마디, 그리고 몰리에르 이래의 성격 희극이 이어진다. 글자 순서를 바꿔 음담을 숨기는 **콩트르페트리(contrepèterie)** 는 프랑스어 특유의 지적 놀이다.
+order_demo:
+  label: 리에종 — 낱말 경계가 녹아 다른 낱말이 된다
+  tokens: [Qu'est-ce qui est, jaune, et qui, attend, "?", Jonathan]
+  punch: 5
+  note: "'jaune attend'[ʒon‿atɑ̃]을 이어 말하면 이름 'Jonathan'[ʒɔnatɑ̃]과 거의 같은 소리가 된다."
+traits:
+  - name: 묵음 글자와 동음
+    detail: 'ver(벌레)·vert(초록)·vers(~쪽으로)·verre(유리잔)는 모두 [vɛʁ].'
+    effect: 칼랑부르, 받아쓰기 함정 문장.
+  - name: 리에종·앙셰느망
+    detail: 'les amis [lezami]처럼 낱말 끝 자음이 다음 모음에 붙는다.'
+    effect: 낱말 경계를 다시 자르는 말장난(Alain Térieur = à l'intérieur).
+  - name: tu / vous
+    detail: 친한 사이의 tu, 공손한 vous.
+    effect: '갑작스러운 tutoiement(반말 전환)이 관계를 뒤집는 장치.'
+  - name: 문법적 성
+    detail: 모든 명사가 남성·여성.
+    effect: 성을 바꿔 뜻을 비트는 놀이(le/la).
+  - name: 에스프리 전통
+    detail: '살롱의 기지, "계단의 재치(l''esprit de l''escalier)"라는 말까지 있다.'
+    effect: 짧고 날카로운 경구, 반어.
+genres:
+  - {name: 중세 소극(farce), period: 15세기, detail: '「파틀랭 선생의 소극」(1460년대 무렵) — 사기꾼이 더 큰 사기꾼에게 당한다.'}
+  - {name: 라블레, period: 16세기, detail: '『가르강튀아와 팡타그뤼엘』 — 거대한 몸, 음식, 배설의 축제적 웃음(카니발레스크).'}
+  - {name: 몰리에르 희극, period: 17세기, detail: 위선자·구두쇠·가짜 의사 같은 성격 희극. 성격의 경직이 웃음이 된다.}
+  - {name: 카바레·샹소니에, period: 19세기 말~, detail: '몽마르트르 카바레의 풍자 노래와 촌극.'}
+  - {name: 만화(BD), period: 20세기, detail: '『아스테릭스』(1959~)는 등장인물 이름까지 말장난 (Abraracourcix 등).'}
+  - {name: 스탠드업, period: 2000년대~, detail: '"자멜 코미디 클럽"(2006~) 이후 영미식 스탠드업이 확산.'}
+examples:
+  - id: FR-01
+    title: 노랗고 기다리는 것
+    type: 전통 어린이 수수께끼
+    original: "Qu'est-ce qui est jaune et qui attend ? — Jonathan."
+    roman: "[kɛs ki ɛ ʒon e ki atɑ̃] — [ʒɔnatɑ̃]"
+    gloss: [[jaune, 노란], [attend, '기다린다 (attendre)'], [Jonathan, '남자 이름 조나탕']]
+    translation: "노랗고, 기다리는 게 뭐게? — 조나탕(Jaune-attend, 노랑-기다림)."
+    fork: [Jonathan, "사람 이름 조나탕", "jaune + attend: 노랑 + 기다린다"]
+    setup: 사물을 묘사하는 수수께끼. 노랗고 기다리는 물건(택시? 바나나?)을 떠올리게 한다.
+    pivot: 'jaune attend을 이어 말하면 리에종 때문에 이름 Jonathan과 소리가 같다.'
+    punch: 답이 물건이 아니라 사람 이름이다.
+    why: 묘사 두 개를 이어 붙인 소리가 이름이 되는 '분절 다시 하기'다. 프랑스 아이들이 가장 먼저 배우는 칼랑부르로 꼽힌다.
+    patterns: [PAT-020]
+    survival: 0
+    survival_note: '번역 불가. 한국어 "자동차를 톡 치면? 카톡"과 같은 구조다.'
+  - id: FR-02
+    title: 테리외르 씨네 두 아들
+    type: '전통 말장난 형식 ("Monsieur et Madame … ont un fils")'
+    original: "Monsieur et Madame Térieur ont deux fils : Alain et Alex."
+    roman: "[alɛ̃ teʁjœʁ] = à l'intérieur / [alɛks teʁjœʁ] = à l'extérieur"
+    gloss: [[ont deux fils, 아들이 둘 있다], [Alain Térieur, "à l'intérieur = 안에"], [Alex Térieur, "à l'extérieur = 밖에"]]
+    translation: "테리외르 씨 부부에게는 아들이 둘 있다. 알랭과 알렉스. (알랭 테리외르 = '안쪽에', 알렉스 테리외르 = '바깥쪽에')"
+    fork: ["Alain / Alex Térieur", "사람 이름 (이름 + 성)", "à l'intérieur / à l'extérieur (안 / 밖)"]
+    setup: '"아무개 씨 부부에게 아들이 있는데 이름이 뭐게?"라는 고정 형식.'
+    pivot: 이름과 성을 이어 말하면 전혀 다른 구절이 된다.
+    punch: 두 아들의 이름이 '안'과 '밖'이라는 짝을 이룬다.
+    why: 형식이 고정되어 있어 무한히 새로 만들 수 있다. 짝을 이루는 두 번째 이름이 첫 번째 말장난을 확인해 주는 반복 구조다.
+    patterns: [PAT-020, PAT-002]
+    survival: 0
+    survival_note: '한국어로는 "김 씨네 아들 이름은? 김밥" 식으로 다시 만들어야 한다.'
+  - id: FR-03
+    title: "그러니까 따님이 말을 못 하는 겁니다"
+    type: '희곡 (몰리에르 「억지 의사」, 1666) — 장면 요약과 결정적 대사'
+    original: |
+      （가짜 의사 스가나렐이 라틴어를 흉내 낸 엉터리 말을 길게 늘어놓은 뒤）
+      « …Et voilà justement ce qui fait que votre fille est muette. »
+    roman: "[e vwala ʒystəmɑ̃ sə ki fɛ kə vɔtʁə fij ɛ mɥɛt]"
+    gloss: [[voilà justement, '바로 그것이'], [ce qui fait que, '~하게 만드는 것'], [muette, '말을 못 하는 (여성형)']]
+    translation: "(가짜 의사가 라틴어 비슷한 횡설수설을 한참 늘어놓고 나서) '…그리고 바로 그것이 따님이 말을 못 하는 이유입니다.'"
+    fork: ["voilà justement", "학문적 결론의 형식 ('바로 그래서')", "아무 설명도 없는 내용 (증상을 되풀이할 뿐)"]
+    setup: 나무꾼 스가나렐이 억지로 의사 행세를 한다. 진찰을 기다리는 아버지 앞에서 라틴어 같은 말을 쏟아 낸다.
+    pivot: 긴 장광설 끝의 '결론'이 처음의 증상(말을 못 한다)을 그대로 되풀이한다.
+    punch: '"왜 말을 못 하는가?"에 대한 답이 "그래서 말을 못 한다"다. 그런데 아버지는 감탄한다.'
+    why: '의미 없는 장광설 연막(PAT-024)과 순환 논증. 전문가의 말투만 흉내 내면 권위가 생긴다는 것을 풍자한다(PAT-012). 이 극의 다른 장면에서 스가나렐이 심장이 오른쪽에 있다고 하자 아버지가 지적하는데, 그는 "요즘은 의학이 그걸 바꿨다"고 받아친다.'
+    patterns: [PAT-024, PAT-012, PAT-003]
+    survival: 4
+    survival_note: '구조가 번역된다. 한국 개그의 "그럴싸한 전문가 흉내"와 같은 계열이다.'
+  - id: FR-04
+    title: '"그 불쌍한 사람!" (타르튀프)'
+    type: '희곡 (몰리에르 「타르튀프」, 1664/1669) 1막 4장'
+    original: |
+      DORINE : Madame eut avant-hier la fièvre jusqu'au soir…
+      ORGON : Et Tartuffe ?
+      DORINE : Tartuffe ? Il se porte à merveille, gros et gras…
+      ORGON : Le pauvre homme !
+    roman: "[lə povʁ ɔm]"
+    gloss: [[la fièvre, 열], [Il se porte à merveille, '아주 건강하다'], [gros et gras, '살찌고 기름지다'], [Le pauvre homme, '가엾은 사람!']]
+    translation: "도린: 마님께서 그저께 밤까지 열이 나셨어요… / 오르공: 그런데 타르튀프는? / 도린: 타르튀프요? 아주 건강해요, 살이 디룩디룩… / 오르공: 가엾은 사람!"
+    fork: ["Le pauvre homme !", "말의 뜻: 불쌍하다는 동정", "상황: 동정받아야 할 사람은 아내인데 위선자를 동정함"]
+    setup: 하녀 도린이 집을 비운 주인에게 아내가 아팠다고 보고한다.
+    pivot: 주인 오르공은 아내 소식을 듣고도 위선자 타르튀프의 안부만 묻는다.
+    punch: 타르튀프가 잘 먹고 잘 잤다는 말을 들을 때마다 "가엾은 사람!"을 되풀이한다. 같은 대사가 반복될수록 관객 웃음이 커진다.
+    why: '캐릭터의 집착(PAT-018)과 반복(PAT-016)이다. 베르그송이 『웃음』(1900)에서 말한 "기계적 경직"의 대표 장면으로 자주 인용된다. 연구소 사례 COR-A-009가 이 장면을 해부했다.'
+    patterns: [PAT-018, PAT-016, PAT-012]
+    survival: 5
+    survival_note: 반복과 집착의 구조라서 어느 언어로든 통한다.
+    lab_cases: [COR-A-009]
+  - id: FR-05
+    title: 시라노의 코 장광설
+    type: '희곡 (에드몽 로스탕 「시라노 드 베르주라크」, 1897) 1막 4장'
+    original: |
+      « C'est un roc ! … c'est un pic ! … c'est un cap !
+      Que dis-je, c'est un cap ? … C'est une péninsule ! »
+    roman: "[sɛt‿œ̃ ʁɔk sɛt‿œ̃ pik sɛt‿œ̃ kap … sɛt‿yn penɛ̃syl]"
+    gloss: [[roc, 바위], [pic, 봉우리], [cap, 곶], [Que dis-je, '내가 뭐라는 거야'], [péninsule, 반도]]
+    translation: "'바위다! 봉우리다! 곶이다! 곶이라고? 아니지, 반도다!'"
+    fork: ["péninsule", "자기 비하: 내 코가 반도만큼 크다", "공격: 네 모욕은 상상력이 모자란다는 조롱"]
+    setup: 한 귀족이 시라노의 큰 코를 두고 "코가… 크군요"라고 밋밋하게 놀린다.
+    pivot: 시라노는 '이렇게 놀렸어야지' 하며 자기 코를 놀리는 말을 스무 가지 말투로 직접 시연한다.
+    punch: '바위→봉우리→곶→반도로 크기가 커진다. "곶이라고? 반도다!"라는 자기 정정이 과장의 정점이다.'
+    why: '과장(PAT-007)과 점층(PAT-005), 그리고 자기비하를 무기로 바꾸는 지위 전복(PAT-004). 놀림당한 사람이 놀림의 주도권을 빼앗는다.'
+    patterns: [PAT-007, PAT-005, PAT-004, PAT-014]
+    survival: 4
+    survival_note: 운율(알렉상드랭)은 사라지지만 점층과 자기 비하의 구조는 남는다.
+  - id: FR-06
+    title: 초록 벌레가 초록 유리잔 쪽으로
+    type: '동음 문장 놀이 (받아쓰기 함정)'
+    original: "Un ver vert va vers un verre vert."
+    roman: "[œ̃ vɛʁ vɛʁ va vɛʁ œ̃ vɛʁ vɛʁ]"
+    gloss: [[ver, 벌레], [vert, 초록], [vers, '~쪽으로'], [verre, 유리잔]]
+    translation: "초록 벌레 한 마리가 초록 유리잔 쪽으로 간다."
+    fork: ["[vɛʁ]", "소리: 다섯 번 똑같이 들림", "글자: ver / vert / vers / verre — 네 가지 철자"]
+    setup: 평범한 장면 묘사.
+    pivot: '[vɛʁ]이라는 소리가 네 가지 철자, 세 가지 품사로 다섯 번 나온다.'
+    punch: 귀로는 같은 소리의 반복인데 눈으로는 전부 다르다. 받아쓰기하는 사람이 당황한다.
+    why: 프랑스어의 묵음 철자 때문에 생기는 놀이다. 프랑스 학교의 '받아쓰기(dictée)' 문화와 엮여 있다. 소리와 글자가 따로 노는 언어라는 것을 그대로 보여 준다.
+    patterns: [PAT-020, PAT-014]
+    survival: 0
+    survival_note: '번역하면 평범한 문장. 중국어 잰말놀이(四是四)와 짝을 이룬다.'
+  - id: FR-07
+    title: 콩트르페트리 — 라블레의 고전
+    type: '말놀이 (라블레 『팡타그뤼엘』, 1532에 전하는 예)'
+    original: "« femme folle à la messe » ↔ « femme molle à la fesse »"
+    roman: "[fam fɔl a la mɛs] ↔ [fam mɔl a la fɛs]"
+    gloss: [[folle, '정신 나간 (여성형)'], [messe, 미사], [molle, '물렁한 (여성형)'], [fesse, 엉덩이]]
+    translation: "'미사에서 정신 나간 여자' ↔ (첫소리를 맞바꾸면) '엉덩이가 물렁한 여자'"
+    fork: ["f ↔ m", "겉 문장: 점잖은 교회 이야기", "첫소리를 맞바꾼 속 문장: 음담"]
+    setup: 겉으로는 점잖고 멀쩡한 문장.
+    pivot: 두 낱말의 첫소리(f와 m)를 맞바꾸면 숨어 있던 음담이 나온다.
+    punch: 듣는 사람이 머릿속에서 소리를 바꾸는 순간에야 웃음이 터진다. 말한 사람은 아무 말도 하지 않은 척할 수 있다.
+    why: '금기를 우회하는 지적 놀이(PAT-026, PAT-028). 풍자 주간지 「르 카나르 앙셰네」는 독자에게 콩트르페트리를 풀게 하는 연재를 오래 실어 왔다.'
+    patterns: [PAT-026, PAT-020, PAT-028]
+    survival: 0
+    survival_note: 'f/m 교환은 프랑스어 낱말에서만 성립한다. 영어 spoonerism, 한국어 "앞글자 바꾸기"가 같은 원리.'
+compare_notes: |
+  프랑스어 칼랑부르는 **낱말 경계를 다시 자르는** 말장난이 많다(Jonathan, Alain Térieur). 영어는 같은 소리 낱말 하나를 갈아끼우는 경우가 많고, 한·중·일은 같은 음절의 한자어를 갈아끼우는 경우가 많다.

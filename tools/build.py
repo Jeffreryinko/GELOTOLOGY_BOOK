@@ -11,6 +11,9 @@ import markdown
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import labdb  # noqa: E402
+import langs as langmod  # noqa: E402
+import art  # noqa: E402
+LANGS = langmod.load()
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "site"
@@ -36,8 +39,8 @@ def page(title, body, depth=0, extra_head="", desc="웃음학 — 웃음·유머
 {FONTS}<link rel="stylesheet" href="{up}assets/style.css">{extra_head}
 <script>try{{var t=localStorage.getItem('gl-theme');if(t)document.documentElement.classList.add(t);var f=localStorage.getItem('gl-fs');if(f)document.documentElement.style.setProperty('--fs',f)}}catch(e){{}}</script>
 </head><body>
-<header class="top"><div class="wrap"><a class="brand" href="{up}index.html">웃음학<small>GELOTOLOGY</small></a>
-<nav class="nav"><a href="{up}volumes/index.html">전집</a><a href="{up}book/index.html">책으로</a><a href="{up}lab/index.html">탐험</a><a href="{up}search.html">검색</a><a href="{up}me.html">나의 서재</a></nav>
+<header class="top"><div class="wrap"><a class="brand" href="{up}index.html"><span class="mark">笑</span>웃음학<small>GELOTOLOGY</small></a>
+<nav class="nav"><a href="{up}volumes/index.html">전집</a><a href="{up}book/index.html">책으로</a><a href="{up}languages/index.html">세계 언어</a><a href="{up}cases/index.html">사례</a><a href="{up}lab/index.html">탐험</a><a href="{up}search.html">검색</a><a href="{up}me.html">나의 서재</a></nav>
 <div class="tools"><button type="button" id="fsDn" aria-label="글자 작게">가−</button><button type="button" id="fsUp" aria-label="글자 크게">가+</button><button type="button" id="thBtn" aria-label="테마 바꾸기">테마</button></div></div></header>
 {body}
 <footer class="foot"><div class="wrap">웃음학 · 원 설계: 구글 시트 「웃음학」 · 본문은 확인된 사실과 해석을 구분해 썼습니다. 수치·인용은 출처를 확인한 것만 실었고, 확인하지 못한 것은 '미확인'으로 표시했습니다.</div></footer>
@@ -85,55 +88,59 @@ def load_chapters():
 COVERS = ["#b4532a", "#2f5d62", "#7a4b8c", "#8a6d1f", "#3d6b3a", "#a33b4f", "#2c4a7a", "#6b4a2f", "#4f6d6b", "#94502e", "#3f3f6e", "#5c6b2a"]
 
 EXPLORE = [
-    ("cases/index.html", "사례 해부실", "실제 웃음 사례 {cases}건을 18개 측면으로 쪼갠 기록. 먼저 '왜 웃긴가' 추리해 보기.", "🔍"),
-    ("curiosity.html", "호기심 탐험", "180개의 질문 카드. 궁금한 것부터 뽑아 읽기.", "❓"),
-    ("theories/index.html", "이론과 기술", "이론 {theories}개와 웃음 기술 {patterns}개, 그리고 이론을 흔드는 반례.", "⚖️"),
-    ("people/index.html", "인류를 웃긴 사람들", "10개 언어 × 13개 십 년, {slots}명의 웃음 창작자 지도.", "🌏"),
-    ("concepts/index.html", "개념 사전", "웃음·유머·놀이… {concepts}개 개념을 여덟 렌즈로.", "📚"),
-    ("hypotheses/index.html", "가설 실험실", "아직 답이 없는 질문 {hyps}개와 그 반증 조건.", "🧪"),
-    ("divisions/index.html", "학문 지도", "12개 본부 · 36개 분과 · 15개 연구 프로젝트.", "🗺️"),
-    ("library/index.html", "문헌함", "논문·영상·사료 {sources}건, 읽은 깊이별 표시.", "🗂️"),
-    ("reports/index.html", "연구 보고서", "논문 정밀 분석과 분과 연구서 {docs}편.", "📄"),
-    ("academy/index.html", "학습실", "교재와 구술시험.", "🎓"),
+    ("languages/index.html", "세계 언어의 웃음", "{langs}개 언어, 예시 {lex}개 — 원문·발음·낱말 풀이·갈림길 그림으로 해부.", "languages"),
+    ("cases/index.html", "사례 해부실", "실제 웃음 사례 {cases}건을 18개 측면으로 쪼갠 기록. 먼저 '왜 웃긴가' 추리해 보기.", "cases"),
+    ("curiosity.html", "호기심 탐험", "180개의 질문 카드. 궁금한 것부터 뽑아 읽기.", "curiosity"),
+    ("theories/index.html", "이론과 기술", "이론 {theories}개와 웃음 기술 {patterns}개, 그리고 이론을 흔드는 반례.", "theories"),
+    ("people/index.html", "인류를 웃긴 사람들", "10개 언어 × 13개 십 년, {slots}명의 웃음 창작자 지도.", "people"),
+    ("concepts/index.html", "개념 사전", "웃음·유머·놀이… {concepts}개 개념을 여덟 렌즈로.", "concepts"),
+    ("hypotheses/index.html", "가설 실험실", "아직 답이 없는 질문 {hyps}개와 그 반증 조건.", "hypotheses"),
+    ("divisions/index.html", "학문 지도", "12개 본부 · 36개 분과 · 15개 연구 프로젝트.", "divisions"),
+    ("library/index.html", "문헌함", "논문·영상·사료 {sources}건, 읽은 깊이별 표시.", "library"),
+    ("reports/index.html", "연구 보고서", "논문 정밀 분석과 분과 연구서 {docs}편.", "reports"),
+    ("academy/index.html", "학습실", "교재와 구술시험.", "academy"),
 ]
 
 
 def explore_cards(up=""):
-    st = labdb.OV["stats"]
     n = dict(cases=len(labdb.CASES), theories=len(labdb.THEORIES), patterns=len(labdb.PATTERNS), slots=len(labdb.SLOTS),
-             concepts=len(labdb.CONCEPTS), hyps=len(labdb.HYPS), sources=len(labdb.SOURCES), docs=len(labdb.DOCS))
-    return "".join(f'<a class="feat" href="{up}{h}"><span class="ic">{ic}</span><h3>{esc(t)}</h3><p>{esc(d.format(**n))}</p></a>' for h, t, d, ic in EXPLORE)
+             concepts=len(labdb.CONCEPTS), hyps=len(labdb.HYPS), sources=len(labdb.SOURCES), docs=len(labdb.DOCS),
+             langs=len(LANGS), lex=sum(len(l["examples"]) for l in LANGS))
+    return "".join(f'<a class="feat" href="{up}{h}">{art.icon(ic)}<h3>{esc(t)}</h3><p>{esc(d.format(**n))}</p></a>' for h, t, d, ic in EXPLORE)
 
 
 def build_home(chs):
     cards = []
     for i, (vid, vm) in enumerate(VOLMETA.items()):
         vc = [c for c in chs if c["vol"] == vid]
-        cards.append(f'<a class="cover" href="volumes/{vid}.html" style="--c:{COVERS[i]}" data-vol="{vid}" data-n="{len(vc)}"><div class="no">제{int(vid[1:])}권</div>'
+        cards.append(f'<a class="cover" href="volumes/{vid}.html" style="--c:{COVERS[i]}" data-vol="{vid}" data-n="{len(vc)}">{art.vol_motif(i)}<div class="no">제{int(vid[1:])}권</div>'
                      f'<h3>{esc(vm["name"])}</h3><p>{esc(vm["blurb"])}</p><div class="prog"><i></i></div><div class="meta">{len(vc)}장 <span class="pr"></span></div></a>')
     intro = md((ROOT / "content/intro.md").read_text(encoding="utf-8"))
-    # 오늘의 사례·질문 후보 (날짜로 하나 고름)
     picks = [dict(id=c["case_id"], t=c["title"], s=c["summary"] or "") for c in labdb.CASES if c.get("summary")]
     qs = [dict(id=c["id"], t=c["title"], l=c["lede"]) for c in chs if c["lede"]]
-    st = labdb.OV["stats"]
-    body = f"""<section class="hero"><div class="wrap"><h1>웃음학<br>사람은 왜, 무엇에, 어떻게 웃는가</h1>
-<p class="lede">아기의 첫 웃음에서 쥐의 초음파, 판소리 마당과 AI의 농담까지. 웃음을 하나의 학문으로 읽는 열두 권, 백팔십 장 — 그리고 그 뒤를 받치는 연구소 데이터.</p>
-<div class="cta"><a class="btn solid" href="ch/V01-C01.html">1장부터 읽기</a><a class="btn" href="book/index.html">책 모드로 읽기</a><a class="btn" href="curiosity.html">질문부터 고르기</a></div>
-<div id="resume" class="resume" hidden></div></div></section>
-<section class="stats"><div class="wrap"><div><b>180</b>장</div><div><b>{len(labdb.CASES)}</b>사례</div><div><b>{len(labdb.SOURCES)}</b>문헌</div><div><b>{len(labdb.THEORIES)}</b>이론</div><div><b>{len(labdb.SLOTS)}</b>창작자</div><div><b>{len(labdb.FIELDS)}</b>분과</div></div></section>
+    lcards = "".join(f'<a class="lpill" href="languages/{l["code"]}.html" style="--c:{l["color"]}">{langmod.emblem(l, "sm")}<span>{esc(l["name"])}</span></a>' for l in LANGS)
+    lex = sum(len(l["examples"]) for l in LANGS)
+    body = f"""<section class="hero home-hero"><div class="wrap hh"><div class="hh-text"><div class="kicker-s">열두 권 · 백팔십 장 · 열한 개 언어</div><h1>사람은 왜,<br>무엇에,<br>어떻게 웃는가</h1>
+<p class="lede">아기의 첫 웃음에서 쥐의 초음파, 판소리 마당과 AI의 농담까지. 웃음을 하나의 학문으로 읽는 책과, 그 뒤를 받치는 연구소 데이터.</p>
+<div class="cta"><a class="btn solid" href="ch/V01-C01.html">1장부터 읽기</a><a class="btn" href="book/index.html">책 모드</a><a class="btn" href="languages/index.html">세계 언어의 웃음</a></div>
+<div id="resume" class="resume" hidden></div></div>
+<figure class="hh-art">{art.laugh_cloud()}<figcaption>세계 열 개 언어에서 웃음소리를 글로 쓰는 법</figcaption></figure></div></section>
+<section class="stats"><div class="wrap"><div><b>180</b>장</div><div><b>{len(LANGS)}</b>언어 · {lex}예시</div><div><b>{len(labdb.CASES)}</b>사례</div><div><b>{len(labdb.SOURCES)}</b>문헌</div><div><b>{len(labdb.THEORIES)}</b>이론</div><div><b>{len(labdb.SLOTS)}</b>창작자</div></div></section>
 <section class="section"><div class="wrap today"><div class="tcard" id="tCase"><div class="kicker-s">오늘의 사례</div><h3></h3><p></p><a>해부 보기 →</a></div>
 <div class="tcard" id="tQ"><div class="kicker-s">오늘의 질문</div><h3></h3><p></p><a>읽으러 가기 →</a></div></div></section>
-<section class="section" style="padding-top:0"><div class="wrap"><h2>열두 권</h2><p class="sub">각 권 15장. 모든 장은 원본 · 읽기모드 · 🔬깊게 세 겹으로 읽을 수 있습니다. 막대는 내가 읽은 만큼 찹니다.</p>
+<section class="section" style="padding-top:0"><div class="wrap"><div class="sh"><span class="sn">01</span><div><h2>열두 권</h2><p class="sub">각 권 15장. 모든 장은 원본 · 읽기모드 · 🔬깊게 세 겹으로 읽을 수 있습니다. 막대는 내가 읽은 만큼 찹니다.</p></div></div>
 <div class="covers">{''.join(cards)}</div></div></section>
-<section class="section" style="padding-top:0"><div class="wrap"><h2>탐험</h2><p class="sub">책 밖으로 나가 원자료를 직접 만져 보는 곳.</p><div class="feats">{explore_cards()}</div></div></section>
-<section class="section" style="padding-top:0"><div class="wrap"><div class="prose" style="margin:0;max-width:40em">{intro}</div></div></section>
+<section class="section band"><div class="wrap"><div class="sh"><span class="sn">02</span><div><h2>세계 언어의 웃음</h2><p class="sub">같은 웃음, 다른 문법. 원문과 발음, 낱말 풀이, 한 낱말이 두 뜻으로 갈라지는 그림으로 {lex}개 예시를 해부했습니다.</p></div></div>
+<div class="lpills">{lcards}</div><p style="margin-top:18px"><a class="btn" href="languages/compare.html">같은 구조, 다른 언어 — 비교표</a></p></div></section>
+<section class="section"><div class="wrap"><div class="sh"><span class="sn">03</span><div><h2>탐험</h2><p class="sub">책 밖으로 나가 원자료를 직접 만져 보는 곳.</p></div></div><div class="feats">{explore_cards()}</div></div></section>
+<section class="section" style="padding-top:0"><div class="wrap"><div class="sh"><span class="sn">04</span><div><h2>이 책을 읽는 법</h2></div></div><div class="prose" style="margin:0;max-width:40em">{intro}</div></div></section>
 <script>window.GL_TODAY={json.dumps(dict(c=picks, q=qs), ensure_ascii=False)};</script>"""
     (OUT / "index.html").write_text(page("웃음학", body), encoding="utf-8")
 
 
 def build_explore_pages(chs, links):
     # 검색
-    (OUT / "assets/search.json").write_text(json.dumps(labdb.search_index(chs), ensure_ascii=False), encoding="utf-8")
+    (OUT / "assets/search.json").write_text(json.dumps(labdb.search_index(chs) + langmod.search_items(LANGS), ensure_ascii=False), encoding="utf-8")
     (OUT / "assets/chapters.json").write_text(json.dumps(
         [dict(id=c["id"], t=c["title"], v=c["vol"], vn=VOLMETA[c["vol"]]["name"]) for c in chs], ensure_ascii=False), encoding="utf-8")
     body = """<section class="section"><div class="wrap narrow"><h2>통합 검색</h2>
@@ -176,7 +183,8 @@ def build_volumes(chs):
         lis = "".join(f'<li><a href="../ch/{c["id"]}.html"><span class="n">{c["id"]}</span><span class="t">{esc(c["title"])}</span>'
                       f'<span class="s">{"" if c["written"] else "집필 예정"}</span></a></li>' for c in vc)
         intro = md(vm.get("intro", ""))
-        body = f"""<div class="chap-head" style="padding:0 20px"><div class="kicker">제{int(vid[1:])}권</div><h1>{esc(vm["name"])}</h1><p class="lede">{esc(vm["blurb"])}</p></div>
+        vi = list(VOLMETA).index(vid)
+        body = f"""<div class="vhero" style="--c:{COVERS[vi]}"><div class="wrap">{art.vol_motif(vi)}<div><div class="kicker">제{int(vid[1:])}권</div><h1>{esc(vm["name"])}</h1><p class="lede">{esc(vm["blurb"])}</p></div></div></div><div style="height:28px"></div>
 <div class="prose" style="padding:0 20px">{intro}</div>
 <div class="wrap" style="max-width:calc(var(--measure) + 40px);padding-top:10px"><p><a class="btn" href="../book/index.html#{vid}">이 권을 책 모드로 읽기</a></p><ul class="toc">{lis}</ul></div>"""
         (OUT / "volumes" / f"{vid}.html").write_text(page(f"제{int(vid[1:])}권 {vm['name']} — 웃음학", body, 1), encoding="utf-8")
@@ -227,7 +235,7 @@ def build_chapters(chs, links):
         pager += "</nav>"
         gl = " ".join(f'<a href="../divisions/index.html#{g}">{g}</a>' for g in re.findall(r"G\d{2}", c["links"] or ""))
         body = f"""<div class="chap-head" style="padding:0 20px" data-ch="{c['id']}" data-title="{esc(c['title'])}"><div class="kicker"><a href="../volumes/{c['vol']}.html">제{int(c['vol'][1:])}권 {esc(vm['name'])}</a> · {c['id']}</div>
-<h1>{esc(c['title'])}</h1>{f'<p class="lede">{esc(c["lede"])}</p>' if c['lede'] else ''}
+<div class="chmotif" style="--c:{COVERS[list(VOLMETA).index(c['vol'])]}">{art.vol_motif(list(VOLMETA).index(c['vol']))}</div><h1>{esc(c['title'])}</h1>{f'<p class="lede">{esc(c["lede"])}</p>' if c['lede'] else ''}
 <div class="tags">연결 분과 {gl or esc(c['links'])}</div>
 <div class="mine"><button type="button" class="mbtn" id="bmBtn">☆ 책갈피</button><button type="button" class="mbtn" id="rdBtn">○ 읽음 표시</button></div></div>
 <div class="modebar"><div class="wrap"><button class="tab" data-m="orig" aria-selected="true">원본</button><button class="tab" data-m="read">읽기모드</button><button class="tab" data-m="deep">🔬 깊게</button><span class="spacer"></span><button class="tab" id="fsBtn" type="button">⛶ 전체화면</button><a href="../book/index.html#{c['id']}">책으로</a></div></div>
@@ -320,6 +328,7 @@ def main():
     build_volumes(chs)
     build_chapters(chs, links)
     labdb.build_all(OUT, page, chs, links)
+    langmod.build(OUT, page, LANGS)
     build_explore_pages(chs, links)
     build_book_data(chs)
     build_lab()

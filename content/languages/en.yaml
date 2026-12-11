@@ -1,0 +1,172 @@
+code: en
+name: 영어
+native: English
+glyph: Aa
+color: "#2c4a7a"
+speakers: 약 15억 명 (제2언어 포함)
+tagline: 철자는 엉망이고 품사는 자유로운, 말장난의 놀이터
+summary: |
+  영어는 **철자와 소리가 따로 노는** 언어다. 그래서 소리가 같은 말(homophone)과 철자가 같은 말(homograph)이 아주 많다. 또 같은 낱말이 별다른 표시 없이 명사도 되고 동사도 된다(zero derivation). 그 결과 한 문장을 두 가지로 읽을 수 있는 경우가 흔하다. "Time flies like an arrow"가 언어학 교과서의 단골 예문이 된 이유다.
+  어순은 주어-동사-목적어(SVO)지만, **문장의 무게가 끝에 실리는** 경향이 있어서 펀치라인 단어는 대개 맨 끝에 온다. 영국 쪽에서는 과소표현(understatement)과 무표정(deadpan)이, 미국 쪽에서는 스탠드업의 자기 고백이 큰 줄기다.
+order_demo:
+  label: 끝 무게(end-weight) — 문장 맨 끝 단어가 판을 바꾼다
+  tokens: [I, used, to, be, a, banker, "but I lost", interest]
+  punch: 7
+  note: "'interest'는 마지막에 와야 한다. '흥미'와 '이자'라는 두 뜻이 앞의 banker 때문에 동시에 켜진다."
+traits:
+  - name: 철자-소리 불일치
+    detail: 'right/write/rite, flower/flour처럼 소리가 같은 말이 많다.'
+    effect: 퍼즐처럼 짜인 말장난(pun), 수수께끼, 'Knock-knock' 농담이 생긴다.
+  - name: 품사 전환(zero derivation)
+    detail: 'flies(날다/파리들), like(처럼/좋아하다)처럼 낱말 하나가 여러 품사로 쓰인다.'
+    effect: 문장 구조 전체가 둘로 갈라지는 구조적 중의성(garden-path)이 생긴다.
+  - name: 구동사와 관용구
+    detail: 'lose interest, kick the bucket처럼 낱말 뜻의 합이 아닌 관용구가 많다.'
+    effect: 관용구를 글자 그대로 읽는 문자적 오해(PAT-008)가 쉽다.
+  - name: 어휘의 층위
+    detail: '게르만계 일상어(eat, die)와 라틴·프랑스계 격식어(consume, expire)가 함께 있다.'
+    effect: 하찮은 일을 거창한 라틴어 어휘로 말하는 배소스(PAT-019).
+  - name: 과소표현 문화 (영국)
+    detail: '"a bit of a problem"이 재앙을 뜻할 수 있다.'
+    effect: 감정을 억누른 말투 자체가 웃음 장치가 된다(PAT-013, PAT-003).
+genres:
+  - {name: 셰익스피어 희극의 말장난, period: 16~17세기, detail: 광대(fool)와 하인의 pun. 『십이야』, 『헛소동』.}
+  - {name: 풍자 산문, period: 18세기, detail: '조너선 스위프트 「겸손한 제안」(1729) — 무표정한 논문 형식의 잔혹한 풍자.'}
+  - {name: 넌센스 시·리머릭, period: 19세기, detail: 에드워드 리어의 『넌센스 책』(1846), 루이스 캐럴.}
+  - {name: 보드빌·뮤직홀, period: 19세기 말~20세기 초, detail: 무대 버라이어티. 무성영화 슬랩스틱(채플린·키튼)이 여기서 나온다.}
+  - {name: 스탠드업 코미디, period: 20세기 중반~, detail: '한 사람이 마이크 하나로. 자기 고백, 관찰, 사회 풍자.'}
+  - {name: 시트콤·스케치, period: 1950년대~, detail: '반복 캐릭터, 녹음된 웃음소리. 영국의 몬티 파이선(1969~)은 부조리 스케치의 기준.'}
+  - {name: 인터넷 밈, period: 2000년대~, detail: 이미지 매크로, 짧은 영상 템플릿의 변주.}
+examples:
+  - id: EN-01
+    title: 은행원은 왜 그만뒀나
+    type: 전통 말장난 (one-liner)
+    original: "I used to be a banker, but I lost interest."
+    roman: ""
+    gloss: [[banker, 은행원], [lose interest, '흥미를 잃다'], [interest, '흥미 / 이자']]
+    translation: "예전엔 은행원이었는데, 흥미(이자)를 잃어서 그만뒀어요."
+    fork: [interest, "흥미 (lose interest = 싫증 나다)", "이자 (은행원이 잃으면 안 되는 것)"]
+    setup: 직업을 그만둔 사연. 평범한 고백처럼 들린다.
+    pivot: "'lose interest'라는 관용구와 은행의 'interest(이자)'."
+    punch: 관용구로 읽어도, 은행 업무로 읽어도 말이 된다. 두 해석이 동시에 맞는다.
+    why: '부조화-해결(THY-001)의 교과서 예시. 앞의 banker가 이자라는 뜻을 미리 켜 두었기 때문에 마지막 단어가 두 갈래로 동시에 읽힌다.'
+    patterns: [PAT-020, PAT-001]
+    survival: 1
+    survival_note: '한국어 "흥미"와 "이자"는 다른 낱말이다. 번역하면 괄호 설명이 붙는다.'
+  - id: EN-02
+    title: 시간은 화살처럼 난다
+    type: 언어학 예문 (흔히 그루초 마르크스 작이라 하지만 출처 불분명)
+    original: "Time flies like an arrow; fruit flies like a banana."
+    roman: ""
+    gloss: [[time flies, '시간이 날아간다'], [fruit flies, '초파리들 (명사)'], [like, '~처럼 (전치사) / 좋아하다 (동사)']]
+    translation: "시간은 화살처럼 날아간다. 초파리는 바나나를 좋아한다."
+    fork: ["flies like", "동사 + 전치사: 날아간다 ~처럼", "명사 + 동사: 파리들이 좋아한다"]
+    setup: 앞 문장은 유명한 격언이다. 뒷문장도 같은 틀로 읽게 된다.
+    pivot: 'fruit flies가 "과일이 난다"가 아니라 "초파리"라는 명사가 되고, like가 동사가 된다.'
+    punch: 같은 틀을 두 번째에 적용하면 엉뚱한 그림(과일이 바나나처럼 날아간다)이 먼저 떠오르고, 다시 읽어야 뜻이 잡힌다.
+    why: 문장 구조 전체가 갈라지는 '정원길 문장(garden-path)'이다. 1960년대 컴퓨터 언어 처리 연구에서 기계가 문장을 여러 방식으로 분석해 버리는 문제를 보여 주는 예로 널리 쓰였다.
+    patterns: [PAT-001, PAT-015]
+    survival: 0
+    survival_note: '한국어는 품사가 어미로 표시되어("날다" / "파리들") 이런 중의성이 생기지 않는다.'
+  - id: EN-03
+    title: "Knock knock"
+    type: 아이들 농담 형식
+    original: |
+      A: Knock knock.
+      B: Who's there?
+      A: Lettuce.
+      B: Lettuce who?
+      A: Lettuce in, it's cold out here!
+    roman: ""
+    gloss: [[knock knock, '똑똑'], [lettuce, '양상추'], ["let us", '우리를 ~하게 해 줘 (let us in = 들여보내 줘)']]
+    translation: "똑똑. — 누구세요? — 양상추. — 양상추 누구? — 양상추(Let us) 들여보내 줘, 밖이 추워!"
+    fork: [Lettuce, "양상추 (이름처럼 대답)", "Let us (들여보내 달라는 말)"]
+    setup: 듣는 사람이 정해진 대사 두 개("Who's there?", "___ who?")를 반드시 말해야 하는 의식 같은 형식.
+    pivot: 이름처럼 말한 낱말(Lettuce)이 문장의 시작(Let us)과 같은 소리.
+    punch: '대답이 이름이 아니라 "들여보내 줘"라는 부탁이 된다.'
+    why: '듣는 사람이 농담에 참여해야 하는 형식이라, 짧고 썰렁해도 공동 놀이의 즐거움이 있다. 아이들이 처음 배우는 말장난 형식으로 쓰인다. 반복 가능한 틀(PAT-002)에 무엇을 넣는가의 놀이.'
+    patterns: [PAT-020, PAT-023]
+    survival: 1
+    survival_note: '틀은 옮길 수 있지만 말장난은 언어마다 새로 만들어야 한다. 한국어로는 "똑똑, 누구세요? 소. 무슨 소? 소리 질러!" 같은 식으로 다시 짠다.'
+  - id: EN-04
+    title: 잠옷 속 코끼리
+    type: '영화 대사 (마르크스 형제 「애니멀 크래커스」, 1930)'
+    original: "One morning I shot an elephant in my pajamas. How he got into my pajamas I'll never know."
+    roman: ""
+    gloss: [[shot an elephant, 코끼리를 쐈다], [in my pajamas, '내 잠옷을 입고 / 내 잠옷 안에 있는']]
+    translation: "어느 날 아침 잠옷 차림으로 코끼리를 쐈어. 그 녀석이 어떻게 내 잠옷에 들어갔는지는 영영 모르겠어."
+    fork: ["in my pajamas", "'나'를 꾸밈: 내가 잠옷을 입고", "'코끼리'를 꾸밈: 잠옷 안의 코끼리"]
+    setup: '탐험담. "잠옷 차림의 나"가 자연스러운 해석이다.'
+    pivot: '꾸밈말 in my pajamas가 꾸미는 대상(부착 위치)을 바꾼다.'
+    punch: '둘째 문장이 첫 문장을 "잠옷 안에 코끼리가 있었다"로 소급해서 다시 읽게 만든다.'
+    why: 문장 구조의 중의성(꾸밈 위치)을 이용한다. 첫 문장만으로는 웃기지 않고 둘째 문장이 첫 문장을 뒤늦게 터뜨린다. 그루초의 무표정한 말투(PAT-003)가 어처구니없는 해석을 진지하게 밀고 나간다.
+    patterns: [PAT-001, PAT-003, PAT-021]
+    survival: 3
+    survival_note: '한국어로도 "잠옷 입은 채로 코끼리를 쐈다" / "잠옷 입은 코끼리를 쐈다"처럼 어느 정도 재현된다.'
+  - id: EN-05
+    title: 수염 난 노인 (리머릭)
+    type: '넌센스 시 (에드워드 리어, 『넌센스 책』 1846)'
+    original: |
+      There was an Old Man with a beard,
+      Who said, "It is just as I feared!—
+      Two Owls and a Hen,
+      Four Larks and a Wren,
+      Have all built their nests in my beard!"
+    roman: ""
+    gloss: [[beard / feared / beard, 'A 각운 (1·2·5행)'], [Hen / Wren, 'B 각운 (3·4행, 짧은 행)'], [Lark, 종다리], [Wren, 굴뚝새]]
+    translation: "수염 난 노인이 있었지 / 그가 말하길 '걱정하던 대로야!' / 올빼미 둘에 암탉 하나 / 종다리 넷에 굴뚝새 하나 / 모두 내 수염에 둥지를 틀었어!"
+    fork: ["beard", "1행: 노인의 특징 소개", "5행: 새들의 둥지 (같은 낱말로 돌아옴)"]
+    setup: 'AABBA 각운의 다섯 줄. 1행에서 인물을 소개한다.'
+    pivot: '짧은 3·4행에서 새 목록이 빠르게 늘어난다(목록 나열, PAT-014).'
+    punch: 5행이 1행의 낱말(beard)로 돌아와 원을 닫는다. 내용은 터무니없는데 형식은 완벽하다.
+    why: 리머릭은 리듬 자체가 웃음 기계다(da-da-DUM). 리어의 리머릭은 마지막 행이 첫 행을 거의 그대로 반복하는 게 특징이고, 후대 리머릭은 마지막 행에 반전을 넣는 쪽으로 발전했다.
+    patterns: [PAT-014, PAT-005, PAT-016]
+    survival: 2
+    survival_note: 내용은 번역되지만 각운과 박자는 사라진다. 시 형식의 웃음은 번역 생존율이 낮다.
+  - id: EN-06
+    title: 겸손한 제안
+    type: '풍자 산문 (조너선 스위프트, 1729)'
+    original: "…a young healthy child well nursed is, at a year old, a most delicious nourishing and wholesome food…"
+    roman: ""
+    gloss: [[well nursed, '잘 먹여 키운'], [wholesome, '건강에 좋은']]
+    translation: "…잘 먹여 키운 건강한 아이는 한 살이 되면 아주 맛있고 영양가 높은 건강식이 된다…"
+    fork: ["wholesome food", "형식: 경제 정책 논문의 냉정한 문체", "내용: 빈민 아이를 먹자는 끔찍한 제안"]
+    setup: 아일랜드 빈곤 문제를 해결하겠다는 진지한 정책 제안서 형식. 통계와 비용 계산이 이어진다.
+    pivot: 해결책이 빈민의 아이를 부자의 식탁에 올리자는 것.
+    punch: 끔찍한 내용을 끝까지 침착한 논문 말투로 밀어붙인다. 독자는 웃다가 소름이 돋는다.
+    why: '무표정(PAT-003)과 귀류법(PAT-025)으로 하는 풍자(PAT-012). 사람을 숫자로만 보는 당대 정책 논리를 끝까지 따라가 그 비인간성을 드러낸다. "웃음이라는 권력"(8권)의 고전 사례.'
+    patterns: [PAT-012, PAT-003, PAT-025, PAT-026]
+    survival: 5
+    survival_note: 말장난이 아니라 논리 구조의 풍자라서 거의 손실 없이 번역된다.
+  - id: EN-07
+    title: 유혹만 빼고
+    type: '희곡 대사 (오스카 와일드 「윈더미어 부인의 부채」, 1892)'
+    original: "I can resist everything except temptation."
+    roman: ""
+    gloss: [[resist, 저항하다], [temptation, 유혹]]
+    translation: "나는 뭐든지 참을 수 있어요. 유혹만 빼고."
+    fork: [temptation, "예외 하나 (작은 단서)", "'참는다'의 정의상 유일한 대상"]
+    setup: 강한 자기 절제 선언처럼 시작한다.
+    pivot: 예외로 든 것이 '참는다'는 말이 원래 가리키는 유일한 대상이다.
+    punch: 선언 전체가 스스로를 지운다. 참을 수 있는 게 아무것도 없다는 말이 된다.
+    why: 와일드식 역설(epigram). 문장 형식은 논리적인데 뜻은 자기모순이다. 셋업이 짧고 펀치가 마지막 한 단어라 인용하기 좋다.
+    patterns: [PAT-001, PAT-011]
+    survival: 5
+    survival_note: 낱말이 아니라 개념 구조라서 대부분의 언어로 그대로 옮겨진다.
+  - id: EN-08
+    title: 톰 스위프티
+    type: 말장난 형식 (20세기 초 소년 소설 『톰 스위프트』 문체 패러디)
+    original: "\"I dropped the toothpaste,\" said Tom, crestfallen."
+    roman: ""
+    gloss: [[crestfallen, '풀이 죽은'], [Crest, '미국 치약 상표'], [fallen, '떨어진']]
+    translation: "\"치약을 떨어뜨렸어.\" 톰이 풀 죽어(크레스트-떨어져) 말했다."
+    fork: [crestfallen, "부사적 표현: 풀이 죽어서", "Crest(치약) + fallen(떨어진)"]
+    setup: 소설 속 대사와 말투 묘사. 대사 뒤에 붙는 '~하게 말했다'는 흔한 문체다.
+    pivot: 말투를 묘사하는 낱말이 대사 내용과 말장난으로 연결된다.
+    punch: '"풀이 죽어"가 동시에 "크레스트 치약이 떨어져"로 읽힌다.'
+    why: 대사에 부사를 지나치게 붙이는 통속 소설 문체를 패러디하는 형식이다. 형식(대사 + said Tom + 부사)이 고정되어 있어 누구나 새로 만들어 볼 수 있다.
+    patterns: [PAT-020, PAT-009]
+    survival: 0
+    survival_note: 상표명과 관용어가 겹치는 영어 전용 말장난.
+compare_notes: |
+  영어 말장난은 대부분 **철자가 다른 같은 소리**를 쓴다. 한국어·일본어·중국어 말장난은 **같은 음절의 다른 한자어**를 쓰는 경우가 많다. 영어의 구조적 중의성(EN-02, EN-04)은 어미로 품사를 표시하는 한국어에서는 잘 생기지 않는 영어만의 강점이다.
