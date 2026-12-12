@@ -122,7 +122,7 @@ def build_home(chs):
     lex = sum(len(l["examples"]) for l in LANGS)
     body = f"""<section class="hero home-hero"><div class="wrap hh"><div class="hh-text"><div class="kicker-s">열두 권 · 백팔십 장 · 열한 개 언어</div><h1>사람은 왜,<br>무엇에,<br>어떻게 웃는가</h1>
 <p class="lede">아기의 첫 웃음에서 쥐의 초음파, 판소리 마당과 AI의 농담까지. 웃음을 하나의 학문으로 읽는 책과, 그 뒤를 받치는 연구소 데이터.</p>
-<div class="cta"><a class="btn solid" href="ch/V01-C01.html">1장부터 읽기</a><a class="btn" href="book/index.html">책 모드</a><a class="btn" href="languages/index.html">세계 언어의 웃음</a></div>
+<div class="cta"><a class="btn solid" href="ch/V01-C01.html">1장부터 읽기</a><a class="btn" href="book/index.html">책 모드</a><a class="btn" href="languages/index.html">세계 언어의 웃음</a><a class="btn" href="assets/gelotology-book.pdf" download="웃음학.pdf">PDF 한 권 (1,132쪽)</a></div>
 <div id="resume" class="resume" hidden></div></div>
 <figure class="hh-art">{art.laugh_cloud()}<figcaption>세계 열 개 언어에서 웃음소리를 글로 쓰는 법</figcaption></figure></div></section>
 <section class="stats"><div class="wrap"><div><b>180</b>장</div><div><b>{len(LANGS)}</b>언어 · {lex}예시</div><div><b>{len(labdb.CASES)}</b>사례</div><div><b>{len(labdb.SOURCES)}</b>문헌</div><div><b>{len(labdb.THEORIES)}</b>이론</div><div><b>{len(labdb.SLOTS)}</b>창작자</div></div></section>
